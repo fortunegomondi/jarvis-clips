@@ -1,3 +1,5 @@
 yt-dlp[default,curl-cffi]
 faster-whisper
+opencv-python-headless>=4.9
+numpy
 requests

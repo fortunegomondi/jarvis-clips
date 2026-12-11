@@ -51,10 +51,10 @@
     }
   ],
   "lookback_hours": 72,
-  "min_seconds": 8,
+  "min_seconds": 12,
   "max_seconds": 58,
   "min_views": 20,
-  "whisper_model": "base.en",
+  "whisper_model": "small.en",
   "hashtags": [
     "#shorts",
     "#streamer",
@@ -88,5 +88,19 @@
     "gamba",
     " bet ",
     "jackpot"
-  ]
+  ],
+  "mine_whisper_model": "base.en",
+  "min_score": 7,
+  "context_before": 35,
+  "cut_gaps_over": 0.65,
+  "caption_size": 92,
+  "caption_highlight": "FFE600",
+  "caption_emphasis": "39FF14",
+  "censor_captions": true,
+  "max_attempts": 5,
+  "moment_max_age_days": 5,
+  "ai_model": "openai/gpt-oss-120b",
+  "mine_vods_per_run": 3,
+  "mine_windows_per_vod": 14,
+  "mine_vod_max_age_days": 4
 }

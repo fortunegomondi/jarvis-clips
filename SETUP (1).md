@@ -1,17 +1,24 @@
 # Jarvis Shorts: setup (about 20 minutes, all free, no card)
 
-Three times a day, Jarvis:
-1. finds the most-watched new clip from your streamers (Kai Cenat, Lacy, Marlon on Twitch; N3on and Lacy on
-   Kick; IShowSpeed's most-replayed stream moment on YouTube), taking turns so the channel stays varied,
-2. picks the best part (max 58 seconds) and turns it into a vertical Short: big hook text at the top, the stream
-   in the middle, word-by-word captions, credit to the streamer,
-3. writes a clickable title, description and hashtags,
-4. sends it to your phone through ntfy (the same app that rings you for emails).
+> **Already running the first version?** Do **"Upgrading to version 2"** at the bottom instead.
 
-It runs on **GitHub Actions**, which is free. Your laptop and phone don't need to be on.
+**Twice a day** Jarvis searches your streamers' **full stream replays**. It finds the loudest, most hyped moments
+and the spots viewers clipped, listens to each one, and asks the AI whether it makes sense on its own and has a
+real payoff. Only moments scoring 7/10 or more are kept.
 
-Jarvis skips gambling and casino clips (slots, Stake, etc.). YouTube removes Shorts that promote casinos,
-and that can get the channel struck.
+**Three times a day** it makes a Short from the best moment it has (or a new viewer clip, with the lead-up added
+so it makes sense). Each Short gets:
+- **framing for a phone:** follows the streamer's face full-screen, or facecam-on-top/gameplay-below for gaming
+- **dead air cut out**, so it moves fast
+- **a hook card** for the first 3 seconds that teases the real payoff
+- **bouncy word-by-word captions** (yellow on the word being said, key words in green), with emoji pops
+- **slurs muted and swear words starred**, so the channel stays monetizable
+- a title, description, hashtags and credit to the streamer
+
+Then it sends the Short to your phone through ntfy.
+
+It runs on **GitHub Actions**, which is free. Your laptop and phone don't need to be on. Jarvis skips gambling and
+casino content: YouTube removes Shorts that promote casinos, and that can get the channel struck.
 
 ---
 
@@ -20,10 +27,11 @@ and that can get the channel struck.
 2. Top right **+** → **New repository**. Name: `jarvis-clips`. Choose **Public** (Actions are then unlimited and
    free, and your phone can download the videos). Tick **Add a README file**. → **Create repository**.
 3. **Add file → Upload files**. Drag in everything from the `jarvis-clips` folder **except** the `.github`
-   folder: `make_short.py`, `youtube_upload.py`, `config.json`, `queue.txt`, `state.json`, `requirements.txt`,
-   `.gitignore`, and the `fonts` folder. → **Commit changes**.
+   folder: `make_short.py`, `mine.py`, `youtube_upload.py`, `config.json`, `queue.txt`, `state.json`,
+   `moments.json`, `requirements.txt`, `.gitignore`, and the `fonts` folder (4 files). → **Commit changes**.
 4. **Add file → Create new file**. In the name box type exactly `.github/workflows/shorts.yml` (the slashes make
    the folders). Paste in the contents of `shorts.yml`. → **Commit changes**.
+5. Do the same for `.github/workflows/mine.yml` with the contents of `mine.yml`.
 
 ## 2. Get a free Twitch key (3 min)
 Needed for Kai Cenat, Lacy and Marlon's Twitch clips.
@@ -49,11 +57,13 @@ Add these four, one at a time (name exactly as written):
 
 ## 4. Switch it on and test (5 min)
 1. Click the **Actions** tab. If asked, click **I understand my workflows, go ahead and enable them**.
-2. Click **Make a Short** on the left → **Run workflow** → **Run workflow**.
-3. Wait 3-5 minutes. A green tick means it worked, and your phone gets a notification "New Short: ...".
+2. Click **Find moments in replays** on the left → **Run workflow** → **Run workflow**. This takes 15-40
+   minutes. When it's done your phone gets "Jarvis found new Shorts material".
+3. Then click **Make a Short** → **Run workflow**. Wait 5-10 minutes for "New Short (8/10): ...".
    A red cross: click it and send me a screenshot of the step that failed.
 
-After that it runs by itself at **14:17, 18:17 and 22:17** Kenya time.
+After that it runs by itself: replays are searched at **09:41 and 21:41**, Shorts are made at **14:17, 18:17 and
+22:17** (Kenya time).
 
 ## 5. Posting a Short (30 seconds each)
 1. On the notification, tap **Get video**. When it has downloaded, tap it → **Share** → **YouTube** → **Short**.
@@ -93,5 +103,37 @@ For long YouTube streams, add the start and end time. Add `| Name` to set the cr
 - **Rules that keep the channel alive:** only post streamers who said yes (keep proof of the permission,
   e.g. a screenshot of the clipping program), always credit them (Jarvis does this), and stay away from
   gambling clips. If a streamer withdraws permission, delete them from config.json.
-- **Free limits:** Groq ~1000 requests/day (Jarvis uses 1 per Short). GitHub Actions: unlimited on a public repo.
+- **Free limits:** each replay search uses about 15-40 AI requests and each Short 1-5. That fits in Groq's free
+  daily limit. If Groq says it's busy, Jarvis waits and carries on. GitHub Actions: unlimited on a public repo.
+- **Settings in config.json:** `min_score` (7 = only post solid moments; raise to 8 to be pickier),
+  `caption_highlight` / `caption_emphasis` (caption colours), `caption_size`, `censor_captions`,
+  `mine_vods_per_run` (replays checked each search).
 - **Making it fully automatic:** see `AUDIT.md`.
+
+---
+
+## Talk to Jarvis about your Shorts
+Jarvis (your phone app) can check on the Shorts, make one on the spot, and queue clips you send it:
+*"How are the Shorts doing?"*, *"Make a Short now"*, *"Clip this: https://kick.com/n3on/clips/..."*,
+*"Look through the latest streams for new moments."*
+
+To connect it (5 min):
+1. On GitHub: your profile picture → **Settings** → **Developer settings** (bottom left) → **Personal access
+   tokens** → **Fine-grained tokens** → **Generate new token**.
+   - Name `jarvis`, Expiration **1 year**.
+   - Repository access: **Only select repositories** → `jarvis-clips`.
+   - Permissions → Repository permissions: **Actions: Read and write**, **Contents: Read and write**.
+   - **Generate token**, then copy it (starts with `github_pat_`).
+2. In **script.google.com** → Jarvis → ⚙️ Project Settings → Script properties, add:
+   - `SHORTS_REPO` = `yourname/jarvis-clips` (e.g. `fortunegomondi/jarvis-clips`)
+   - `GITHUB_TOKEN` = the token
+3. Paste the new `Code.gs` into the script, save, then **Deploy → Manage deployments → ✏️ → New version → Deploy**.
+
+## Upgrading to version 2
+1. In your `jarvis-clips` repo, **Add file → Upload files** and drag in: `make_short.py`, `mine.py`,
+   `requirements.txt`, `config.json`, `moments.json`, `.gitignore`, and the `fonts` folder (now 4 files: the new
+   ones are `LuckiestGuy-Regular.ttf` and `LICENSE-LuckiestGuy.txt`). → **Commit changes** (it replaces the old ones).
+2. Open `.github/workflows/shorts.yml` → ✏️ → select all → paste the new `shorts.yml` → **Commit changes**.
+3. **Add file → Create new file** → name `.github/workflows/mine.yml` → paste `mine.yml` → **Commit changes**.
+4. Do **step 4** above (run "Find moments in replays", then "Make a Short").
+5. Optional: connect it to Jarvis (the section above).
