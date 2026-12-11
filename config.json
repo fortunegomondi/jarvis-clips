@@ -102,5 +102,9 @@
   "ai_model": "openai/gpt-oss-120b",
   "mine_vods_per_run": 3,
   "mine_windows_per_vod": 14,
-  "mine_vod_max_age_days": 4
+  "mine_vod_max_age_days": 4,
+  "call_when_done": true,
+  "jarvis_app_url": "",
+  "quiet_hours": "22-07",
+  "utc_offset_hours": 3
 }

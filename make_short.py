@@ -786,7 +786,16 @@ def publish(video, meta):
     return f"https://github.com/{repo}/releases/download/{tag}/{name}", f"https://github.com/{repo}/releases/tag/{tag}"
 
 
-def notify(title, message, url=None, page=None, priority=4):
+def quiet_now():
+    try:
+        a, b = [int(x) for x in CFG.get("quiet_hours", "").split("-")]
+    except Exception:
+        return False
+    h = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=CFG.get("utc_offset_hours", 0))).hour
+    return (a <= h or h < b) if a > b else (a <= h < b)
+
+
+def notify(title, message, url=None, page=None, priority=4, call=False):
     topic = env("NTFY_TOPIC")
     if not topic:
         log("NTFY_TOPIC not set: no phone notification")
@@ -796,6 +805,12 @@ def notify(title, message, url=None, page=None, priority=4):
         body.update({"attach": url, "click": page or url,
                      "actions": [{"action": "view", "label": "Get video", "url": url},
                                  {"action": "view", "label": "Open YouTube", "url": "https://studio.youtube.com"}]})
+    app = CFG.get("jarvis_app_url", "").strip()
+    if call and app and not quiet_now():  # ring like a phone call; tapping it opens Jarvis on the call screen
+        link = app.split("?")[0] + "?call=short"
+        body.update({"priority": 5, "tags": ["telephone_receiver"], "title": "Jarvis is calling: " + title,
+                     "click": link})
+        body["actions"] = [{"action": "view", "label": "Answer", "url": link}] + body.get("actions", [])[:2]
     try:
         requests.post(env("NTFY_SERVER") or "https://ntfy.sh", json=body, timeout=20).raise_for_status()
     except Exception as e:
@@ -945,7 +960,7 @@ def main():
     how = "" if uploaded.startswith("Uploaded") else ("Tap 'Get video', then Share -> YouTube -> Short. "
                                                       "Long-press this message to copy the title and description.\n\n")
     notify(f"New Short ({pack.get('score', '?'):.0f}/10): {name}" if isinstance(pack.get("score"), (int, float)) else f"New Short: {name}",
-           f"{uploaded}{how}TITLE:\n{title}\n\nDESCRIPTION:\n{desc}", url, page)
+           f"{uploaded}{how}TITLE:\n{title}\n\nDESCRIPTION:\n{desc}", url, page, call=CFG.get("call_when_done", True))
     log("Done:", url)
     return 0
 
