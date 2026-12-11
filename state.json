@@ -4,7 +4,9 @@
  ],
  "turn": 1,
  "made": 1,
- "mined": [],
+ "mined": [
+  "twvod:2955651728"
+ ],
  "last_name": "Kai Cenat",
  "history": [
   {
@@ -14,5 +16,6 @@
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261211-2015-kai-cenat/kai-cenat-12112015.mp4"
   }
- ]
+ ],
+ "mine_turn": 1
 }

@@ -1,1 +1,36 @@
-[]
+[
+ {
+  "id": "twvod:2955651728@1523",
+  "vod": "twvod:2955651728",
+  "url": "https://www.twitch.tv/videos/2955651728",
+  "platform": "Twitch",
+  "handle": "kaicenat",
+  "name": "Kai Cenat",
+  "start": 1523.0,
+  "end": 1535.0,
+  "score": 7.0,
+  "why": "Funny punchline “Oh my farts!” follows a hype build‑up and works alone.",
+  "hook": "WHAT DID HE SAY NEXT?",
+  "title": "Kai Cenat drops a wild line 😂",
+  "description": "Kai builds hype and then shouts “Oh my farts!”",
+  "hashtags": [
+   "#KaiCenat",
+   "#FunnyClip",
+   "#TwitchMoments"
+  ],
+  "emphasis": [
+   "oh my farts"
+  ],
+  "emojis": [
+   {
+    "t": 1532.5,
+    "e": "😂"
+   },
+   {
+    "t": 1533.0,
+    "e": "🤯"
+   }
+  ],
+  "found": "2026-12-11T22:07:47+00:00"
+ }
+]
