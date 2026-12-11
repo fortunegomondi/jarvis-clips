@@ -1,1 +1,18 @@
-{"used": [], "turn": 0, "made": 0}
+{
+ "used": [
+  "tw:RichVenomousTaroBCouch-QggMHMJqbO1bVWvV"
+ ],
+ "turn": 1,
+ "made": 1,
+ "mined": [],
+ "last_name": "Kai Cenat",
+ "history": [
+  {
+   "when": "2026-12-11T20:15+00:00",
+   "name": "Kai Cenat",
+   "title": "Kai Cenat Names His Favorite Marvel Movies 😂",
+   "score": 8.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261211-2015-kai-cenat/kai-cenat-12112015.mp4"
+  }
+ ]
+}
