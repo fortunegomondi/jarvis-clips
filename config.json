@@ -1,0 +1,92 @@
+{
+  "streamers": [
+    {
+      "name": "Kai Cenat",
+      "sources": [
+        {
+          "platform": "twitch",
+          "handle": "kaicenat"
+        }
+      ]
+    },
+    {
+      "name": "Lacy",
+      "sources": [
+        {
+          "platform": "twitch",
+          "handle": "lacy"
+        },
+        {
+          "platform": "kick",
+          "handle": "lacy"
+        }
+      ]
+    },
+    {
+      "name": "Marlon",
+      "sources": [
+        {
+          "platform": "twitch",
+          "handle": "marlon"
+        }
+      ]
+    },
+    {
+      "name": "N3on",
+      "sources": [
+        {
+          "platform": "kick",
+          "handle": "n3on"
+        }
+      ]
+    },
+    {
+      "name": "IShowSpeed",
+      "sources": [
+        {
+          "platform": "youtube",
+          "handle": "@IShowSpeed"
+        }
+      ]
+    }
+  ],
+  "lookback_hours": 72,
+  "min_seconds": 8,
+  "max_seconds": 58,
+  "min_views": 20,
+  "whisper_model": "base.en",
+  "hashtags": [
+    "#shorts",
+    "#streamer",
+    "#funny",
+    "#clips"
+  ],
+  "credit_note": "Clipped with permission.",
+  "auto_upload": false,
+  "upload_privacy": "private",
+  "skip_categories": [
+    "slots",
+    "casino",
+    "gambling",
+    "poker",
+    "roulette",
+    "blackjack",
+    "virtual casino"
+  ],
+  "skip_twitch_game_ids": [
+    "498566",
+    "29452"
+  ],
+  "skip_words": [
+    "bonanza",
+    "slots",
+    "casino",
+    " stake",
+    "rainbet",
+    "roobet",
+    "gamdom",
+    "gamba",
+    " bet ",
+    "jackpot"
+  ]
+}

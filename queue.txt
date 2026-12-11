@@ -1,0 +1,4 @@
+# Paste clip links here, one per line, and Jarvis uses them first (newest Shorts come from the top line).
+# Works with Twitch, Kick and YouTube links. Optional: add the streamer's name after a | like this:
+# https://www.twitch.tv/kaicenat/clip/SomeClipName | Kai Cenat
+# For a long video, add a time range: https://www.youtube.com/watch?v=XXXX 1:02:10-1:02:55 | IShowSpeed
