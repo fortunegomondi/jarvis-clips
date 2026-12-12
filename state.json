@@ -1,9 +1,10 @@
 {
  "used": [
-  "tw:RichVenomousTaroBCouch-QggMHMJqbO1bVWvV"
+  "tw:RichVenomousTaroBCouch-QggMHMJqbO1bVWvV",
+  "twvod:2955651728@1523"
  ],
- "turn": 1,
- "made": 1,
+ "turn": 2,
+ "made": 2,
  "mined": [
   "twvod:2955651728"
  ],
@@ -15,6 +16,13 @@
    "title": "Kai Cenat Names His Favorite Marvel Movies 😂",
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261211-2015-kai-cenat/kai-cenat-12112015.mp4"
+  },
+  {
+   "when": "2026-12-12T07:24+00:00",
+   "name": "Kai Cenat",
+   "title": "Kai Cenat drops a wild line 😂",
+   "score": 7.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261212-0724-kai-cenat/kai-cenat-12120724.mp4"
   }
  ],
  "mine_turn": 1
