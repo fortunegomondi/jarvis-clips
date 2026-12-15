@@ -17,7 +17,10 @@
   "twvod:2956741889",
   "twvod:2958185384",
   "kickvod:01a26dab-bbc8-7efb-9763-f826a1c50ccb",
-  "twvod:2956017265"
+  "twvod:2956017265",
+  "twvod:2955384860",
+  "twvod:2958813064",
+  "kickvod:01a278d2-d9f0-721a-ab30-8faf232c5604"
  ],
  "last_name": "N3on",
  "history": [
@@ -64,5 +67,5 @@
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261215-0842-n3on/n3on-12150842.mp4"
   }
  ],
- "mine_turn": 1
+ "mine_turn": 4
 }

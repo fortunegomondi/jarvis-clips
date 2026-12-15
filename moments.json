@@ -480,6 +480,41 @@
   "found": "2026-12-14T08:19:51+00:00"
  },
  {
+  "id": "twvod:2955384860@2637",
+  "vod": "twvod:2955384860",
+  "url": "https://www.twitch.tv/videos/2955384860",
+  "platform": "Twitch",
+  "handle": "lacy",
+  "name": "Lacy",
+  "start": 2637.5,
+  "end": 2649.5,
+  "score": 8.0,
+  "why": "The absurd “Is that Anthony Davis?” answer is instantly funny and self‑contained.",
+  "hook": "YOU WON'T BELIEVE THIS ANSWER",
+  "title": "Lacy’s Epic Anthony Davis Slip 🤣",
+  "description": "Lacy asks for a pre‑AD1 person and drops the wild Anthony Davis guess.",
+  "hashtags": [
+   "#Lacy",
+   "#FunnyClip",
+   "#TwitchMoments"
+  ],
+  "emphasis": [
+   "anthony davis",
+   "person who lived before ad1"
+  ],
+  "emojis": [
+   {
+    "t": 2639.0,
+    "e": "🤯"
+   },
+   {
+    "t": 2639.2,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-15T14:26:42+00:00"
+ },
+ {
   "id": "twvod:2955651728@1523",
   "vod": "twvod:2955651728",
   "url": "https://www.twitch.tv/videos/2955651728",
@@ -1071,5 +1106,351 @@
    }
   ],
   "found": "2026-12-14T08:19:30+00:00"
+ },
+ {
+  "id": "twvod:2958813064@1356",
+  "vod": "twvod:2958813064",
+  "url": "https://www.twitch.tv/videos/2958813064",
+  "platform": "Twitch",
+  "handle": "marlon",
+  "name": "Marlon",
+  "start": 1356.0,
+  "end": 1378.0,
+  "score": 7.0,
+  "why": "Funny hype about something being \"very tight\" with a big reaction",
+  "hook": "WATCH THIS HYPE MOMENT",
+  "title": "Marlon Gets HYPED Over \"TIGHT\" 🤯",
+  "description": "Marlon builds up a crazy moment and then goes wild about something being \"very tight\"",
+  "hashtags": [
+   "#Marlon",
+   "#Hype",
+   "#TwitchClip"
+  ],
+  "emphasis": [
+   "very tight",
+   "oh my god"
+  ],
+  "emojis": [
+   {
+    "t": 1373.8,
+    "e": "🔥"
+   }
+  ],
+  "found": "2026-12-15T14:28:18+00:00"
+ },
+ {
+  "id": "twvod:2958813064@1775",
+  "vod": "twvod:2958813064",
+  "url": "https://www.twitch.tv/videos/2958813064",
+  "platform": "Twitch",
+  "handle": "marlon",
+  "name": "Marlon",
+  "start": 1775.5,
+  "end": 1790.5,
+  "score": 7.0,
+  "why": "The line “dog, you're a pork chop” is a funny, self‑contained joke that works without context",
+  "hook": "WHAT DID HE JUST SAY?",
+  "title": "Marlon Calls Someone a Pork Chop 😂",
+  "description": "Marlon drops a random, hilarious insult that catches everyone off guard",
+  "hashtags": [
+   "#Marlon",
+   "#FunnyClip",
+   "#TwitchMoments"
+  ],
+  "emphasis": [
+   "d",
+   "o",
+   "g",
+   " ",
+   "y",
+   "o",
+   "u",
+   ""
+  ],
+  "emojis": [
+   {
+    "t": 1780.5,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-15T14:28:31+00:00"
+ },
+ {
+  "id": "twvod:2958813064@2924",
+  "vod": "twvod:2958813064",
+  "url": "https://www.twitch.tv/videos/2958813064",
+  "platform": "Twitch",
+  "handle": "marlon",
+  "name": "Marlon",
+  "start": 2924.0,
+  "end": 2937.0,
+  "score": 7.0,
+  "why": "The face‑hat reaction is funny and self‑contained.",
+  "hook": "WHAT'S A FACE HAT??",
+  "title": "Marlon’s Epic Face‑Hat Reveal 😂",
+  "description": "Marlon spots a crazy \"face hat\" and goes wild.",
+  "hashtags": [
+   "#Marlon",
+   "#FaceHat",
+   "#TwitchMoments",
+   "#FunnyClip"
+  ],
+  "emphasis": [
+   "face hat",
+   "crazy",
+   "look at that"
+  ],
+  "emojis": [
+   {
+    "t": 2924.5,
+    "e": "🤯"
+   },
+   {
+    "t": 2928.2,
+    "e": "😂"
+   },
+   {
+    "t": 2932.0,
+    "e": "🔥"
+   }
+  ],
+  "found": "2026-12-15T14:29:14+00:00"
+ },
+ {
+  "id": "twvod:2958813064@6722",
+  "vod": "twvod:2958813064",
+  "url": "https://www.twitch.tv/videos/2958813064",
+  "platform": "Twitch",
+  "handle": "marlon",
+  "name": "Marlon",
+  "start": 6722.0,
+  "end": 6734.0,
+  "score": 7.0,
+  "why": "The clip has a sudden hype reaction that’s funny on its own",
+  "hook": "WATCH THIS EPIC WIPE",
+  "title": "Marlon’s EPIC Wipe Got Everyone HYPED! 🔥",
+  "description": "Marlon wipes the bro and the chat goes wild!",
+  "hashtags": [
+   "#Marlon",
+   "#TwitchFails",
+   "#HypeClip"
+  ],
+  "emphasis": [
+   "j",
+   "u",
+   "s",
+   "t",
+   " ",
+   "w",
+   "i",
+   "p"
+  ],
+  "emojis": [
+   {
+    "t": 6723.0,
+    "e": "🤯"
+   },
+   {
+    "t": 6724.0,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-15T14:29:27+00:00"
+ },
+ {
+  "id": "kickvod:01a278d2-d9f0-721a-ab30-8faf232c5604@5753",
+  "vod": "kickvod:01a278d2-d9f0-721a-ab30-8faf232c5604",
+  "url": "https://kick.com/n3on/videos/01a278d2-d9f0-721a-ab30-8faf232c5604",
+  "platform": "Kick",
+  "handle": "n3on",
+  "name": "N3on",
+  "start": 5753.0,
+  "end": 5765.0,
+  "score": 7.0,
+  "why": "Unexpected fight card announcement and far-future date creates a funny surprise.",
+  "hook": "KAZAKHSTAN FIGHT CARD??",
+  "title": "N3on Reacts to Crazy Kazakhstan Fight Card Announcement 🤯",
+  "description": "N3on drops a bombshell about a 2027 fight card in Kazakhstan and his shocked reaction.",
+  "hashtags": [
+   "#N3on",
+   "#KickStream",
+   "#FunnyReaction",
+   "#Kazakhstan"
+  ],
+  "emphasis": [
+   "fight card",
+   "kazakhstan",
+   "2027",
+   "wow",
+   "damn"
+  ],
+  "emojis": [
+   {
+    "t": 5754.0,
+    "e": "🤯"
+   },
+   {
+    "t": 5756.0,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-15T14:30:20+00:00"
+ },
+ {
+  "id": "kickvod:01a278d2-d9f0-721a-ab30-8faf232c5604@7035",
+  "vod": "kickvod:01a278d2-d9f0-721a-ab30-8faf232c5604",
+  "url": "https://kick.com/n3on/videos/01a278d2-d9f0-721a-ab30-8faf232c5604",
+  "platform": "Kick",
+  "handle": "n3on",
+  "name": "N3on",
+  "start": 7035,
+  "end": 7047,
+  "score": 7.0,
+  "why": "Clear setup of giving cash and funny payoff of counting 400, works standalone.",
+  "hook": "WATCH THE CASH REVEAL",
+  "title": "N3on Drops Unexpected Cash 💰",
+  "description": "N3on pulls out cash and ends with a surprising total.",
+  "hashtags": [
+   "#N3on",
+   "#LiveStream",
+   "#FunnyMoment"
+  ],
+  "emphasis": [
+   "cash",
+   "400",
+   "team"
+  ],
+  "emojis": [
+   {
+    "t": 7035.2,
+    "e": "💸"
+   },
+   {
+    "t": 7040.4,
+    "e": "🤯"
+   }
+  ],
+  "found": "2026-12-15T14:30:35+00:00"
+ },
+ {
+  "id": "kickvod:01a278d2-d9f0-721a-ab30-8faf232c5604@7418",
+  "vod": "kickvod:01a278d2-d9f0-721a-ab30-8faf232c5604",
+  "url": "https://kick.com/n3on/videos/01a278d2-d9f0-721a-ab30-8faf232c5604",
+  "platform": "Kick",
+  "handle": "n3on",
+  "name": "N3on",
+  "start": 7418.0,
+  "end": 7430.0,
+  "score": 7.0,
+  "why": "Clear funny escalation about a cake war with a punchy UFC line.",
+  "hook": "WAR OVER CAKE?",
+  "title": "N3on Starts a Cake War 😂🔥",
+  "description": "N3on and friends argue about a cake war that even gets compared to UFC.",
+  "hashtags": [
+   "#N3on",
+   "#CakeWar",
+   "#FunnyClip"
+  ],
+  "emphasis": [
+   "war",
+   "cake",
+   "ufc"
+  ],
+  "emojis": [
+   {
+    "t": 7423.9,
+    "e": "🤯"
+   },
+   {
+    "t": 7423.9,
+    "e": "🥊"
+   },
+   {
+    "t": 7423.9,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-15T14:30:47+00:00"
+ },
+ {
+  "id": "kickvod:01a278d2-d9f0-721a-ab30-8faf232c5604@13752",
+  "vod": "kickvod:01a278d2-d9f0-721a-ab30-8faf232c5604",
+  "url": "https://kick.com/n3on/videos/01a278d2-d9f0-721a-ab30-8faf232c5604",
+  "platform": "Kick",
+  "handle": "n3on",
+  "name": "N3on",
+  "start": 13752.5,
+  "end": 13764.5,
+  "score": 7.0,
+  "why": "Clear pain hype builds to a funny profanity outburst.",
+  "hook": "WATCH HIS KNEE PAIN REACT",
+  "title": "N3on’s Knee Pain Gets Hilarious 😂",
+  "description": "N3on screams about his knee and drops a wild line.",
+  "hashtags": [
+   "#N3on",
+   "#KneePain",
+   "#LiveStreamMoments"
+  ],
+  "emphasis": [
+   "b",
+   "a",
+   "d",
+   " ",
+   "p",
+   "a",
+   "i",
+   "n"
+  ],
+  "emojis": [
+   {
+    "t": 13753.8,
+    "e": "🤬"
+   },
+   {
+    "t": 13755.9,
+    "e": "😱"
+   },
+   {
+    "t": 13757.0,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-15T14:31:28+00:00"
+ },
+ {
+  "id": "kickvod:01a278d2-d9f0-721a-ab30-8faf232c5604@14017",
+  "vod": "kickvod:01a278d2-d9f0-721a-ab30-8faf232c5604",
+  "url": "https://kick.com/n3on/videos/01a278d2-d9f0-721a-ab30-8faf232c5604",
+  "platform": "Kick",
+  "handle": "n3on",
+  "name": "N3on",
+  "start": 14017.0,
+  "end": 14031.0,
+  "score": 7.0,
+  "why": "Clear punchline about the singer flipping a car with hype reaction.",
+  "hook": "WHO FLIPPED THE CAR?",
+  "title": "N3on Reacts to the Singer Who Flipped a Car 🚗",
+  "description": "N3on discovers the singer is the guy who flipped a car and goes wild.",
+  "hashtags": [
+   "#N3on",
+   "#KickStream",
+   "#FunnyMoment",
+   "#CarFlip"
+  ],
+  "emphasis": [
+   "the singer",
+   "flipped the car"
+  ],
+  "emojis": [
+   {
+    "t": 14027.0,
+    "e": "🤯"
+   },
+   {
+    "t": 14028.0,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-15T14:31:46+00:00"
  }
 ]
