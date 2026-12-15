@@ -5,10 +5,11 @@
   "kick:clip_01M9HXD1PFERZJYM0FECDKAH8Y",
   "tw:ExcitedTubularMelonPraiseIt-2AA12gFagvu1g4qR",
   "tw:TameUglyAdminSMOrc-6d8aTkAYJuwuWWOn",
-  "twvod:2956113693@2640"
+  "twvod:2956113693@2640",
+  "kickvod:01a26388-32c0-718e-86c6-017fd145d29e@2122"
  ],
- "turn": 0,
- "made": 5,
+ "turn": 1,
+ "made": 6,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -18,7 +19,7 @@
   "kickvod:01a26dab-bbc8-7efb-9763-f826a1c50ccb",
   "twvod:2956017265"
  ],
- "last_name": "Lacy",
+ "last_name": "N3on",
  "history": [
   {
    "when": "2026-12-11T20:15+00:00",
@@ -54,6 +55,13 @@
    "title": "Lacy's Epic Tyson Fury Roast 😂",
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261214-0230-lacy/lacy-12140230.mp4"
+  },
+  {
+   "when": "2026-12-15T08:42+00:00",
+   "name": "N3on",
+   "title": "N3on's Epic Fail! 😱",
+   "score": 8.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261215-0842-n3on/n3on-12150842.mp4"
   }
  ],
  "mine_turn": 1
