@@ -21,7 +21,10 @@
   "twvod:2956017265",
   "twvod:2955384860",
   "twvod:2958813064",
-  "kickvod:01a278d2-d9f0-721a-ab30-8faf232c5604"
+  "kickvod:01a278d2-d9f0-721a-ab30-8faf232c5604",
+  "twvod:2959980078",
+  "twvod:2959709796",
+  "twvod:2959709089"
  ],
  "last_name": "Kai Cenat",
  "history": [
@@ -75,5 +78,5 @@
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261216-0503-kai-cenat/kai-cenat-12160503.mp4"
   }
  ],
- "mine_turn": 4
+ "mine_turn": 3
 }

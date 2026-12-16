@@ -515,6 +515,123 @@
   "found": "2026-12-15T14:26:42+00:00"
  },
  {
+  "id": "twvod:2959980078@9310",
+  "vod": "twvod:2959980078",
+  "url": "https://www.twitch.tv/videos/2959980078",
+  "platform": "Twitch",
+  "handle": "kaicenat",
+  "name": "Kai Cenat",
+  "start": 9310.0,
+  "end": 9322.0,
+  "score": 8.0,
+  "why": "The hype birthday shout and Kai's reaction are instantly funny and understandable.",
+  "hook": "WAIT FOR THE BIRTHDAY SHOUT",
+  "title": "Kai Cenat's Epic Birthday Surprise 😂",
+  "description": "Kai gets a wild birthday shoutout that blows up the chat.",
+  "hashtags": [
+   "#KaiCenat",
+   "#BirthdaySurprise",
+   "#TikTokShorts"
+  ],
+  "emphasis": [
+   "birthday",
+   "bro",
+   "thank you",
+   "casa nick"
+  ],
+  "emojis": [
+   {
+    "t": 9313.0,
+    "e": "🎉"
+   },
+   {
+    "t": 9314.0,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-16T08:51:44+00:00"
+ },
+ {
+  "id": "twvod:2959709796@592",
+  "vod": "twvod:2959709796",
+  "url": "https://www.twitch.tv/videos/2959709796",
+  "platform": "Twitch",
+  "handle": "lacy",
+  "name": "Lacy",
+  "start": 592.6,
+  "end": 607.2,
+  "score": 8.0,
+  "why": "The repeated claim \"I was 60\" is a funny, self‑deprecating punchline that works alone.",
+  "hook": "WHAT'S HIS REAL WEIGHT?",
+  "title": "Lacy's HILARIOUS WEIGHT CONFESSION 😂",
+  "description": "Lacy keeps insisting he's only 60kg while everyone guesses 160!",
+  "hashtags": [
+   "#Lacy",
+   "#WeightGuess",
+   "#TwitchClip"
+  ],
+  "emphasis": [
+   "i",
+   " ",
+   "w",
+   "a",
+   "s",
+   " ",
+   "6",
+   "0"
+  ],
+  "emojis": [
+   {
+    "t": 605.0,
+    "e": "😂"
+   },
+   {
+    "t": 607.0,
+    "e": "🤣"
+   }
+  ],
+  "found": "2026-12-16T08:53:45+00:00"
+ },
+ {
+  "id": "twvod:2959709089@8850",
+  "vod": "twvod:2959709089",
+  "url": "https://www.twitch.tv/videos/2959709089",
+  "platform": "Twitch",
+  "handle": "marlon",
+  "name": "Marlon",
+  "start": 8850.0,
+  "end": 8862.0,
+  "score": 8.0,
+  "why": "Marlon’s sudden hype reaction at 38‑46 s is funny and self‑contained.",
+  "hook": "WAIT FOR THE HYPE REACTION",
+  "title": "Marlon’s Epic Hype Moment 😲",
+  "description": "Marlon goes off at 38 seconds, delivering a wild reaction that lands perfectly.",
+  "hashtags": [
+   "#Marlon",
+   "#LiveReaction",
+   "#HypeClip"
+  ],
+  "emphasis": [
+   "you didn't even get the fuck away",
+   "no, that's"
+  ],
+  "emojis": [
+   {
+    "t": 8852.0,
+    "e": "🤯"
+   },
+   {
+    "t": 8859.0,
+    "e": "😂"
+   },
+   {
+    "t": 8874.0,
+    "e": "🔥"
+   }
+  ],
+  "found": "2026-12-16T08:56:56+00:00"
+ },
+ {
   "id": "twvod:2955651728@1523",
   "vod": "twvod:2955651728",
   "url": "https://www.twitch.tv/videos/2955651728",
@@ -1452,5 +1569,262 @@
    }
   ],
   "found": "2026-12-15T14:31:46+00:00"
+ },
+ {
+  "id": "twvod:2959980078@5029",
+  "vod": "twvod:2959980078",
+  "url": "https://www.twitch.tv/videos/2959980078",
+  "platform": "Twitch",
+  "handle": "kaicenat",
+  "name": "Kai Cenat",
+  "start": 5029.0,
+  "end": 5041.0,
+  "score": 7.0,
+  "why": "Clear setup and punchline about talking to a dog, understandable without context.",
+  "hook": "HE TALKED TO A DOG?",
+  "title": "Kai Cenat's Epic Dog Talk 🤯",
+  "description": "Kai gets wild talking to a dog and drops a hilarious line.",
+  "hashtags": [
+   "#KaiCenat",
+   "#FunnyClip",
+   "#Shorts"
+  ],
+  "emphasis": [
+   "talking to you dog",
+   "no word to my mom"
+  ],
+  "emojis": [
+   {
+    "t": 5032.0,
+    "e": "🐶"
+   },
+   {
+    "t": 5033.0,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-16T08:51:13+00:00"
+ },
+ {
+  "id": "twvod:2959980078@5687",
+  "vod": "twvod:2959980078",
+  "url": "https://www.twitch.tv/videos/2959980078",
+  "platform": "Twitch",
+  "handle": "kaicenat",
+  "name": "Kai Cenat",
+  "start": 5687.7,
+  "end": 5699.7,
+  "score": 7.0,
+  "why": "The clip builds a roast and lands with a shocking self‑insult line, clear payoff within seconds",
+  "hook": "WATCH THIS INSULT",
+  "title": "Kai Cenot’s Epic Roast 😂",
+  "description": "Kai gets roasted and drops a shocking self‑insult in seconds",
+  "hashtags": [
+   "#KaiCenat",
+   "#Roast",
+   "#Shorts"
+  ],
+  "emphasis": [
+   "ugly as hell",
+   "n***a",
+   "that's me"
+  ],
+  "emojis": [
+   {
+    "t": 5690.6,
+    "e": "🤯"
+   },
+   {
+    "t": 5691.9,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-16T08:51:18+00:00"
+ },
+ {
+  "id": "twvod:2959980078@8324",
+  "vod": "twvod:2959980078",
+  "url": "https://www.twitch.tv/videos/2959980078",
+  "platform": "Twitch",
+  "handle": "kaicenat",
+  "name": "Kai Cenat",
+  "start": 8324.0,
+  "end": 8336.0,
+  "score": 7.0,
+  "why": "The \"You dicked out\" line is a clear, funny payoff that works without context.",
+  "hook": "HE SAID THIS OUT LOUD",
+  "title": "Kai Cent's Epic \"You dicked out\" Moment 😂",
+  "description": "Kai drops a hilarious \"You dicked out\" line that cracks up the chat.",
+  "hashtags": [
+   "#KaiCenat",
+   "#FunnyMoment",
+   "#Shorts"
+  ],
+  "emphasis": [
+   "you dicked out"
+  ],
+  "emojis": [
+   {
+    "t": 8326.0,
+    "e": "😂"
+   },
+   {
+    "t": 8328.0,
+    "e": "🤯"
+   }
+  ],
+  "found": "2026-12-16T08:51:39+00:00"
+ },
+ {
+  "id": "twvod:2959980078@12391",
+  "vod": "twvod:2959980078",
+  "url": "https://www.twitch.tv/videos/2959980078",
+  "platform": "Twitch",
+  "handle": "kaicenat",
+  "name": "Kai Cenat",
+  "start": 12391.0,
+  "end": 12403.0,
+  "score": 7.0,
+  "why": "The repeated \"Is that Tom boy?\" builds hype and ends with a surprised reaction.",
+  "hook": "WHAT'S THIS GUY SAYING?",
+  "title": "Kai Cenet’s Epic \"Tom Boy\" Moment 😂",
+  "description": "Kai goes wild trying to figure out the \"Tom boy\" hype.",
+  "hashtags": [
+   "#KaiCenat",
+   "#TikTokFunny",
+   "#LiveStreamMoments"
+  ],
+  "emphasis": [
+   "tom",
+   "boy",
+   "oh my god"
+  ],
+  "emojis": [
+   {
+    "t": 12395.5,
+    "e": "🤯"
+   },
+   {
+    "t": 12397.8,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-16T08:52:17+00:00"
+ },
+ {
+  "id": "twvod:2959709796@2401",
+  "vod": "twvod:2959709796",
+  "url": "https://www.twitch.tv/videos/2959709796",
+  "platform": "Twitch",
+  "handle": "lacy",
+  "name": "Lacy",
+  "start": 2401.5,
+  "end": 2413.5,
+  "score": 7.0,
+  "why": "Lacy builds hype about a 'philosophical revolutionary idea' and then reacts with an exaggerated 'Wow, really?' that lands as a funny payoff.",
+  "hook": "HE CLAIMS A BIG IDEA",
+  "title": "Lacy's Crazy 'Revolutionary' Theory 🤯",
+  "description": "Lacy hype‑up a 'philosophical revolutionary idea' and then goes wild with 'Wow, really?'",
+  "hashtags": [
+   "#Lacy",
+   "#StreamerMoments",
+   "#HypeClip"
+  ],
+  "emphasis": [
+   "philosophical revolutionary idea",
+   "wow, really"
+  ],
+  "emojis": [
+   {
+    "t": 2407.2,
+    "e": "🤯"
+   },
+   {
+    "t": 2407.8,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-16T08:54:10+00:00"
+ },
+ {
+  "id": "twvod:2959709796@10261",
+  "vod": "twvod:2959709796",
+  "url": "https://www.twitch.tv/videos/2959709796",
+  "platform": "Twitch",
+  "handle": "lacy",
+  "name": "Lacy",
+  "start": 10261.0,
+  "end": 10273.0,
+  "score": 7.0,
+  "why": "The hot‑dog line gets a loud, funny reaction and stands alone.",
+  "hook": "WHAT DID HE GET?",
+  "title": "Lacy's Epic Hot Dog Surprise 😂",
+  "description": "Lacy gets a wild hot‑dog reaction that cracks everyone up.",
+  "hashtags": [
+   "#Lacy",
+   "#HotDog",
+   "#FunnyMoment"
+  ],
+  "emphasis": [
+   "hot dog",
+   "bro",
+   "laugh"
+  ],
+  "emojis": [
+   {
+    "t": 10266.0,
+    "e": "🌭"
+   },
+   {
+    "t": 10267.0,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-16T08:54:37+00:00"
+ },
+ {
+  "id": "twvod:2959709089@2990",
+  "vod": "twvod:2959709089",
+  "url": "https://www.twitch.tv/videos/2959709089",
+  "platform": "Twitch",
+  "handle": "marlon",
+  "name": "Marlon",
+  "start": 2990.0,
+  "end": 3002.0,
+  "score": 7.0,
+  "why": "The chaotic landing call‑out is funny and understandable without context.",
+  "hook": "WHAT'S THIS BUTTER?",
+  "title": "Marlon Calls It 'Butter' Landing 😂",
+  "description": "Marlon reacts to his first landing with a hilarious 'butter' comment.",
+  "hashtags": [
+   "#Marlon",
+   "#GamingMoments",
+   "#FunnyLanding"
+  ],
+  "emphasis": [
+   "b",
+   "r",
+   "o",
+   "",
+   " ",
+   "y",
+   "o",
+   "u"
+  ],
+  "emojis": [
+   {
+    "t": 2991.2,
+    "e": "🧈"
+   },
+   {
+    "t": 2993.0,
+    "e": "😂"
+   },
+   {
+    "t": 2994.9,
+    "e": "🚀"
+   }
+  ],
+  "found": "2026-12-16T08:56:08+00:00"
  }
 ]
