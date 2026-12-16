@@ -6,10 +6,11 @@
   "tw:ExcitedTubularMelonPraiseIt-2AA12gFagvu1g4qR",
   "tw:TameUglyAdminSMOrc-6d8aTkAYJuwuWWOn",
   "twvod:2956113693@2640",
-  "kickvod:01a26388-32c0-718e-86c6-017fd145d29e@2122"
+  "kickvod:01a26388-32c0-718e-86c6-017fd145d29e@2122",
+  "twvod:2956741889@4978"
  ],
- "turn": 1,
- "made": 6,
+ "turn": 2,
+ "made": 7,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -22,7 +23,7 @@
   "twvod:2958813064",
   "kickvod:01a278d2-d9f0-721a-ab30-8faf232c5604"
  ],
- "last_name": "N3on",
+ "last_name": "Kai Cenat",
  "history": [
   {
    "when": "2026-12-11T20:15+00:00",
@@ -65,6 +66,13 @@
    "title": "N3on's Epic Fail! 😱",
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261215-0842-n3on/n3on-12150842.mp4"
+  },
+  {
+   "when": "2026-12-16T05:03+00:00",
+   "name": "Kai Cenat",
+   "title": "Kai Cenat's Epic Hype Moment 😂",
+   "score": 8.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261216-0503-kai-cenat/kai-cenat-12160503.mp4"
   }
  ],
  "mine_turn": 4
