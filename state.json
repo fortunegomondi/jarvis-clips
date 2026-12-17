@@ -8,10 +8,11 @@
   "twvod:2956113693@2640",
   "kickvod:01a26388-32c0-718e-86c6-017fd145d29e@2122",
   "twvod:2956741889@4978",
-  "kickvod:01a26388-32c0-718e-86c6-017fd145d29e@2393"
+  "kickvod:01a26388-32c0-718e-86c6-017fd145d29e@2393",
+  "twvod:2958185384@597"
  ],
- "turn": 3,
- "made": 8,
+ "turn": 4,
+ "made": 9,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -30,7 +31,7 @@
   "twvod:2960663854",
   "twvod:2960882060"
  ],
- "last_name": "N3on",
+ "last_name": "Lacy",
  "history": [
   {
    "when": "2026-12-11T20:15+00:00",
@@ -87,6 +88,13 @@
    "title": "N3on’s \"Skinny Clean\" Moment 😂",
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261216-2019-n3on/n3on-12162019.mp4"
+  },
+  {
+   "when": "2026-12-17T17:16+00:00",
+   "name": "Lacy",
+   "title": "Lacy Reacts to Silky's Crazy Urinal Bat 😂",
+   "score": 8.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261217-1716-lacy/lacy-12171716.mp4"
   }
  ],
  "mine_turn": 3
