@@ -744,6 +744,83 @@
   "found": "2026-12-17T13:49:48+00:00"
  },
  {
+  "id": "kickvod:01a28402-0a80-73da-ad4c-05724500b7f6@5202",
+  "vod": "kickvod:01a28402-0a80-73da-ad4c-05724500b7f6",
+  "url": "https://kick.com/n3on/videos/01a28402-0a80-73da-ad4c-05724500b7f6",
+  "platform": "Kick",
+  "handle": "n3on",
+  "name": "N3on",
+  "start": 5202.0,
+  "end": 5219.0,
+  "score": 8.0,
+  "why": "The frantic biscuit chant builds to a surprising bean‑biscuit reveal that lands with a loud reaction.",
+  "hook": "WHAT'S IN THE BISCUIT?",
+  "title": "N3on’s Epic Biscuit Reveal 😂",
+  "description": "N3on shouts about biscuits, gets trolled, and the surprise ingredient is revealed.",
+  "hashtags": [
+   "#N3on",
+   "#BiscuitFail",
+   "#KickStream"
+  ],
+  "emphasis": [
+   "biscuit",
+   "i'm getting trolled",
+   "from beans"
+  ],
+  "emojis": [
+   {
+    "t": 5216.0,
+    "e": "😂"
+   },
+   {
+    "t": 5217.0,
+    "e": "🤯"
+   }
+  ],
+  "found": "2026-12-17T22:29:00+00:00"
+ },
+ {
+  "id": "kickvod:01a28402-0a80-73da-ad4c-05724500b7f6@7509",
+  "vod": "kickvod:01a28402-0a80-73da-ad4c-05724500b7f6",
+  "url": "https://kick.com/n3on/videos/01a28402-0a80-73da-ad4c-05724500b7f6",
+  "platform": "Kick",
+  "handle": "n3on",
+  "name": "N3on",
+  "start": 7509.8,
+  "end": 7527.3,
+  "score": 8.0,
+  "why": "The line about eating with his hands is a funny, self‑contained payoff that works without context.",
+  "hook": "WAIT FOR THE FOOD REACTION",
+  "title": "N3on’s Epic Nigerian Food Moment 🤯",
+  "description": "N3on gets hyped about eating authentic Nigerian food with his hands.",
+  "hashtags": [
+   "#N3on",
+   "#FoodChallenge",
+   "#KickStream"
+  ],
+  "emphasis": [
+   "e",
+   "a",
+   "t",
+   "i",
+   "n",
+   "g",
+   " ",
+   "w"
+  ],
+  "emojis": [
+   {
+    "t": 7525.5,
+    "e": "🤤"
+   },
+   {
+    "t": 7525.5,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-17T22:29:19+00:00"
+ },
+ {
   "id": "twvod:2955651728@1523",
   "vod": "twvod:2955651728",
   "url": "https://www.twitch.tv/videos/2955651728",
@@ -2214,77 +2291,5 @@
    }
   ],
   "found": "2026-12-17T13:47:32+00:00"
- },
- {
-  "id": "twvod:2960663854@8504",
-  "vod": "twvod:2960663854",
-  "url": "https://www.twitch.tv/videos/2960663854",
-  "platform": "Twitch",
-  "handle": "lacy",
-  "name": "Lacy",
-  "start": 8504.0,
-  "end": 8516.5,
-  "score": 7.0,
-  "why": "Clear setup with the ornament reveal and a funny, hype payoff.",
-  "hook": "WHAT'S IN THE BOX?",
-  "title": "Lacy's Epic Ornament Surprise 🤣",
-  "description": "Lacy opens a mysterious box and gets an unexpected Stitch reaction.",
-  "hashtags": [
-   "#Lacy",
-   "#TwitchClip",
-   "#FunnyMoment",
-   "#Stitch"
-  ],
-  "emphasis": [
-   "little ornament",
-   "stitch",
-   "bitch"
-  ],
-  "emojis": [
-   {
-    "t": 8515.0,
-    "e": "😂"
-   },
-   {
-    "t": 8514.8,
-    "e": "🤯"
-   }
-  ],
-  "found": "2026-12-17T13:47:35+00:00"
- },
- {
-  "id": "twvod:2960663854@8821",
-  "vod": "twvod:2960663854",
-  "url": "https://www.twitch.tv/videos/2960663854",
-  "platform": "Twitch",
-  "handle": "lacy",
-  "name": "Lacy",
-  "start": 8821.0,
-  "end": 8833.0,
-  "score": 7.0,
-  "why": "Funny surprise reaction when Lacy pretends to apply something to eyebrows and says 'Ouch, my eyes.'",
-  "hook": "WHAT HAPPENED TO HER EYES?",
-  "title": "Lacy's Eyebrow Fail 😂",
-  "description": "Lacy tries a weird eyebrow trick and ends up saying 'Ouch, my eyes!'",
-  "hashtags": [
-   "#Lacy",
-   "#FunnyFail",
-   "#TikTokShorts"
-  ],
-  "emphasis": [
-   "ouch",
-   "my eyes"
-  ],
-  "emojis": [
-   {
-    "t": 8824.1,
-    "e": "🤕"
-   },
-   {
-    "t": 8824.5,
-    "e": "😂"
-   }
-  ],
-  "found": "2026-12-17T13:47:40+00:00"
  }
 ]
