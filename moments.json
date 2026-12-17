@@ -632,6 +632,118 @@
   "found": "2026-12-16T08:56:56+00:00"
  },
  {
+  "id": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81@3230",
+  "vod": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
+  "url": "https://kick.com/n3on/videos/01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
+  "platform": "Kick",
+  "handle": "n3on",
+  "name": "N3on",
+  "start": 3230.8,
+  "end": 3242.8,
+  "score": 8.0,
+  "why": "Clear setup and hype payoff when N3on lands the bait and wins.",
+  "hook": "HE JUST WON THE BAIT!",
+  "title": "N3on’s Epic Bait Win! 🎉",
+  "description": "N3on reacts to catching the bait and winning big.",
+  "hashtags": [
+   "#N3on",
+   "#KickStream",
+   "#EpicWin"
+  ],
+  "emphasis": [
+   "he just won",
+   "he just made it"
+  ],
+  "emojis": [
+   {
+    "t": 3241.1,
+    "e": "🎉"
+   },
+   {
+    "t": 3242.0,
+    "e": "😱"
+   }
+  ],
+  "found": "2026-12-17T13:45:16+00:00"
+ },
+ {
+  "id": "twvod:2960663854@5584",
+  "vod": "twvod:2960663854",
+  "url": "https://www.twitch.tv/videos/2960663854",
+  "platform": "Twitch",
+  "handle": "lacy",
+  "name": "Lacy",
+  "start": 5584.0,
+  "end": 5596.0,
+  "score": 8.0,
+  "why": "The surprise gift reaction is clear, funny and self‑contained.",
+  "hook": "WHAT DID SHE JUST GET?",
+  "title": "Lacy's Epic Massage Gun Surprise 😲",
+  "description": "Lacy reacts to an unexpected vibrating massage gun gift.",
+  "hashtags": [
+   "#Lacy",
+   "#SurpriseGift",
+   "#FunnyReaction"
+  ],
+  "emphasis": [
+   "holy shit",
+   "vibrating massage gun",
+   "gift"
+  ],
+  "emojis": [
+   {
+    "t": 5588.6,
+    "e": "🤯"
+   },
+   {
+    "t": 5589.2,
+    "e": "💥"
+   }
+  ],
+  "found": "2026-12-17T13:47:28+00:00"
+ },
+ {
+  "id": "twvod:2960882060@9039",
+  "vod": "twvod:2960882060",
+  "url": "https://www.twitch.tv/videos/2960882060",
+  "platform": "Twitch",
+  "handle": "marlon",
+  "name": "Marlon",
+  "start": 9039.0,
+  "end": 9051.0,
+  "score": 8.0,
+  "why": "High energy hype line with clear payoff works standalone.",
+  "hook": "WAIT FOR THE HYPE",
+  "title": "Marlon’s Epic Hype Moment 🔥",
+  "description": "Marlon drops a wild hype line that blows up the chat.",
+  "hashtags": [
+   "#Marlon",
+   "#Hype",
+   "#TwitchClip"
+  ],
+  "emphasis": [
+   "g",
+   "o",
+   "o",
+   "d",
+   " ",
+   "d",
+   "e",
+   "a"
+  ],
+  "emojis": [
+   {
+    "t": 9040.7,
+    "e": "🔥"
+   },
+   {
+    "t": 9041.5,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-17T13:49:48+00:00"
+ },
+ {
   "id": "twvod:2955651728@1523",
   "vod": "twvod:2955651728",
   "url": "https://www.twitch.tv/videos/2955651728",
@@ -1826,5 +1938,353 @@
    }
   ],
   "found": "2026-12-16T08:56:08+00:00"
+ },
+ {
+  "id": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81@1493",
+  "vod": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
+  "url": "https://kick.com/n3on/videos/01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
+  "platform": "Kick",
+  "handle": "n3on",
+  "name": "N3on",
+  "start": 1493.0,
+  "end": 1505.0,
+  "score": 7.0,
+  "why": "The sudden scream and “DONNASS!” creates a shocking, funny reaction that works alone.",
+  "hook": "WHAT DID HE JUST SCREAM?",
+  "title": "N3on’s Epic “DONNASS!” Scream 😱",
+  "description": "N3on loses it with a wild scream and the unexpected word “DONNASS!”",
+  "hashtags": [
+   "#N3on",
+   "#KickStream",
+   "#EpicScream",
+   "#Shorts"
+  ],
+  "emphasis": [
+   "ahhh",
+   "donnass"
+  ],
+  "emojis": [
+   {
+    "t": 1494.0,
+    "e": "😱"
+   },
+   {
+    "t": 1495.0,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-17T13:45:05+00:00"
+ },
+ {
+  "id": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81@3907",
+  "vod": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
+  "url": "https://kick.com/n3on/videos/01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
+  "platform": "Kick",
+  "handle": "n3on",
+  "name": "N3on",
+  "start": 3907.0,
+  "end": 3919.0,
+  "score": 7.0,
+  "why": "The hype glass moment is funny and self‑contained.",
+  "hook": "WHAT'S THIS GLASS?",
+  "title": "N3on's Epic Glass Hype 😂",
+  "description": "N3on gets hyped over a mysterious glass and the chat goes wild.",
+  "hashtags": [
+   "#N3on",
+   "#LiveHype",
+   "#FunnyMoment"
+  ],
+  "emphasis": [
+   "glass",
+   "woo",
+   "hype"
+  ],
+  "emojis": [
+   {
+    "t": 3908.0,
+    "e": "🤯"
+   },
+   {
+    "t": 3909.0,
+    "e": "😂"
+   },
+   {
+    "t": 3910.0,
+    "e": "🔥"
+   }
+  ],
+  "found": "2026-12-17T13:45:31+00:00"
+ },
+ {
+  "id": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81@4088",
+  "vod": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
+  "url": "https://kick.com/n3on/videos/01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
+  "platform": "Kick",
+  "handle": "n3on",
+  "name": "N3on",
+  "start": 4088.7,
+  "end": 4100.7,
+  "score": 7.0,
+  "why": "A quick hype burst with a funny “Two rides down” line and immediate reaction.",
+  "hook": "WAIT FOR THE HYPE",
+  "title": "N3on’s Epic “Two Rides Down” Hype 😂",
+  "description": "N3on drops a wild hype line and the chat goes crazy.",
+  "hashtags": [
+   "#N3on",
+   "#HypeClip",
+   "#Shorts"
+  ],
+  "emphasis": [
+   "two rides down",
+   "hype",
+   "god"
+  ],
+  "emojis": [
+   {
+    "t": 4090.2,
+    "e": "🔥"
+   },
+   {
+    "t": 4091.9,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-17T13:45:36+00:00"
+ },
+ {
+  "id": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81@4356",
+  "vod": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
+  "url": "https://kick.com/n3on/videos/01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
+  "platform": "Kick",
+  "handle": "n3on",
+  "name": "N3on",
+  "start": 4356.5,
+  "end": 4368.5,
+  "score": 7.0,
+  "why": "A hype reaction with a clear payoff (\"Damn you strong as hell\") that stands alone",
+  "hook": "HE'S GONNA BE STUNNED",
+  "title": "N3on Gets Shocked by Crazy Strength 💪",
+  "description": "N3on reacts to someone’s insane strength on stream",
+  "hashtags": [
+   "#",
+   "#N",
+   "#3",
+   "#o",
+   "#n"
+  ],
+  "emphasis": [
+   "d",
+   "a",
+   "m",
+   "n",
+   " ",
+   "y",
+   "o",
+   "u"
+  ],
+  "emojis": [
+   {
+    "t": 4357.2,
+    "e": "😂"
+   },
+   {
+    "t": 4360.8,
+    "e": "💪"
+   }
+  ],
+  "found": "2026-12-17T13:45:48+00:00"
+ },
+ {
+  "id": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81@4644",
+  "vod": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
+  "url": "https://kick.com/n3on/videos/01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
+  "platform": "Kick",
+  "handle": "n3on",
+  "name": "N3on",
+  "start": 4644.0,
+  "end": 4656.0,
+  "score": 7.0,
+  "why": "Excited reaction to unknown chat sender creates hype.",
+  "hook": "WHO SENT THIS??",
+  "title": "N3on's Crazy Chat Mystery 😱",
+  "description": "N3on freaks out when the chat sends a surprise message.",
+  "hashtags": [
+   "#N3on",
+   "#LiveChat",
+   "#Shorts"
+  ],
+  "emphasis": [
+   "w",
+   "h",
+   "o",
+   " ",
+   "s",
+   "e",
+   "n",
+   "t"
+  ],
+  "emojis": [
+   {
+    "t": 4647.0,
+    "e": "😲"
+   },
+   {
+    "t": 4651.5,
+    "e": "🤯"
+   },
+   {
+    "t": 4655.0,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-17T13:45:58+00:00"
+ },
+ {
+  "id": "twvod:2960663854@3958",
+  "vod": "twvod:2960663854",
+  "url": "https://www.twitch.tv/videos/2960663854",
+  "platform": "Twitch",
+  "handle": "lacy",
+  "name": "Lacy",
+  "start": 3958.0,
+  "end": 3971.0,
+  "score": 7.0,
+  "why": "Lacy delivers a funny rant about voting the UK out because of its food, clear setup and punchline.",
+  "hook": "WHY IS THE UK VOTED OUT?",
+  "title": "Lacy Roasts the UK Over Food 😂",
+  "description": "Lacy explains why the UK should be voted out because of its terrible food.",
+  "hashtags": [
+   "#Lacy",
+   "#UKRoast",
+   "#FunnyRant"
+  ],
+  "emphasis": [
+   "uk's gotta go",
+   "worst food",
+   "beans on toast"
+  ],
+  "emojis": [
+   {
+    "t": 3960.2,
+    "e": "🤔"
+   },
+   {
+    "t": 3969.5,
+    "e": "😂"
+   },
+   {
+    "t": 3971.0,
+    "e": "🔥"
+   }
+  ],
+  "found": "2026-12-17T13:47:25+00:00"
+ },
+ {
+  "id": "twvod:2960663854@8303",
+  "vod": "twvod:2960663854",
+  "url": "https://www.twitch.tv/videos/2960663854",
+  "platform": "Twitch",
+  "handle": "lacy",
+  "name": "Lacy",
+  "start": 8303.5,
+  "end": 8315.5,
+  "score": 7.0,
+  "why": "The hype moment at 40 seconds with a big thank‑you and chat reaction is clear and self‑contained.",
+  "hook": "WAIT FOR THE HYPE REACTION",
+  "title": "Lacy's Epic Gift Shoutout 🎉",
+  "description": "Lacy thanks the chat for a massive gift and the hype erupts.",
+  "hashtags": [
+   "#Lacy",
+   "#TwitchClip",
+   "#GiftReaction"
+  ],
+  "emphasis": [
+   "points",
+   "thank you",
+   "10 gifted"
+  ],
+  "emojis": [
+   {
+    "t": 8305.3,
+    "e": "🔥"
+   },
+   {
+    "t": 8306.0,
+    "e": "👏"
+   }
+  ],
+  "found": "2026-12-17T13:47:32+00:00"
+ },
+ {
+  "id": "twvod:2960663854@8504",
+  "vod": "twvod:2960663854",
+  "url": "https://www.twitch.tv/videos/2960663854",
+  "platform": "Twitch",
+  "handle": "lacy",
+  "name": "Lacy",
+  "start": 8504.0,
+  "end": 8516.5,
+  "score": 7.0,
+  "why": "Clear setup with the ornament reveal and a funny, hype payoff.",
+  "hook": "WHAT'S IN THE BOX?",
+  "title": "Lacy's Epic Ornament Surprise 🤣",
+  "description": "Lacy opens a mysterious box and gets an unexpected Stitch reaction.",
+  "hashtags": [
+   "#Lacy",
+   "#TwitchClip",
+   "#FunnyMoment",
+   "#Stitch"
+  ],
+  "emphasis": [
+   "little ornament",
+   "stitch",
+   "bitch"
+  ],
+  "emojis": [
+   {
+    "t": 8515.0,
+    "e": "😂"
+   },
+   {
+    "t": 8514.8,
+    "e": "🤯"
+   }
+  ],
+  "found": "2026-12-17T13:47:35+00:00"
+ },
+ {
+  "id": "twvod:2960663854@8821",
+  "vod": "twvod:2960663854",
+  "url": "https://www.twitch.tv/videos/2960663854",
+  "platform": "Twitch",
+  "handle": "lacy",
+  "name": "Lacy",
+  "start": 8821.0,
+  "end": 8833.0,
+  "score": 7.0,
+  "why": "Funny surprise reaction when Lacy pretends to apply something to eyebrows and says 'Ouch, my eyes.'",
+  "hook": "WHAT HAPPENED TO HER EYES?",
+  "title": "Lacy's Eyebrow Fail 😂",
+  "description": "Lacy tries a weird eyebrow trick and ends up saying 'Ouch, my eyes!'",
+  "hashtags": [
+   "#Lacy",
+   "#FunnyFail",
+   "#TikTokShorts"
+  ],
+  "emphasis": [
+   "ouch",
+   "my eyes"
+  ],
+  "emojis": [
+   {
+    "t": 8824.1,
+    "e": "🤕"
+   },
+   {
+    "t": 8824.5,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-17T13:47:40+00:00"
  }
 ]
