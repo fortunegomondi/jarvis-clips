@@ -9,10 +9,11 @@
   "kickvod:01a26388-32c0-718e-86c6-017fd145d29e@2122",
   "twvod:2956741889@4978",
   "kickvod:01a26388-32c0-718e-86c6-017fd145d29e@2393",
-  "twvod:2958185384@597"
+  "twvod:2958185384@597",
+  "kickvod:01a26388-32c0-718e-86c6-017fd145d29e@2619"
  ],
- "turn": 4,
- "made": 9,
+ "turn": 0,
+ "made": 10,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -32,7 +33,7 @@
   "twvod:2960882060",
   "kickvod:01a28402-0a80-73da-ad4c-05724500b7f6"
  ],
- "last_name": "Lacy",
+ "last_name": "N3on",
  "history": [
   {
    "when": "2026-12-11T20:15+00:00",
@@ -96,6 +97,13 @@
    "title": "Lacy Reacts to Silky's Crazy Urinal Bat 😂",
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261217-1716-lacy/lacy-12171716.mp4"
+  },
+  {
+   "when": "2026-12-17T22:50+00:00",
+   "name": "N3on",
+   "title": "N3on’s Weird Foot Obsession 😂",
+   "score": 8.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261217-2250-n3on/n3on-12172250.mp4"
   }
  ],
  "mine_turn": 4
