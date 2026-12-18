@@ -821,6 +821,42 @@
   "found": "2026-12-17T22:29:19+00:00"
  },
  {
+  "id": "twvod:2961660241@9507",
+  "vod": "twvod:2961660241",
+  "url": "https://www.twitch.tv/videos/2961660241",
+  "platform": "Twitch",
+  "handle": "marlon",
+  "name": "Marlon",
+  "start": 9507.5,
+  "end": 9519.5,
+  "score": 8.0,
+  "why": "Marlon's surprised reaction to a crazy ball throw is instantly funny and self‑contained.",
+  "hook": "YOU WON'T BELIEVE THIS THROW",
+  "title": "Marlon’s Epic Ball Fail 😆",
+  "description": "Marlon gets shocked when the ball flies over his head.",
+  "hashtags": [
+   "#Marlon",
+   "#FunnyFail",
+   "#TwitchClip"
+  ],
+  "emphasis": [
+   "chuck the ball",
+   "above my star",
+   "player"
+  ],
+  "emojis": [
+   {
+    "t": 9509.2,
+    "e": "🤯"
+   },
+   {
+    "t": 9510.5,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-18T13:25:35+00:00"
+ },
+ {
   "id": "twvod:2955651728@1523",
   "vod": "twvod:2955651728",
   "url": "https://www.twitch.tv/videos/2955651728",
@@ -2255,41 +2291,5 @@
    }
   ],
   "found": "2026-12-17T13:47:25+00:00"
- },
- {
-  "id": "twvod:2960663854@8303",
-  "vod": "twvod:2960663854",
-  "url": "https://www.twitch.tv/videos/2960663854",
-  "platform": "Twitch",
-  "handle": "lacy",
-  "name": "Lacy",
-  "start": 8303.5,
-  "end": 8315.5,
-  "score": 7.0,
-  "why": "The hype moment at 40 seconds with a big thank‑you and chat reaction is clear and self‑contained.",
-  "hook": "WAIT FOR THE HYPE REACTION",
-  "title": "Lacy's Epic Gift Shoutout 🎉",
-  "description": "Lacy thanks the chat for a massive gift and the hype erupts.",
-  "hashtags": [
-   "#Lacy",
-   "#TwitchClip",
-   "#GiftReaction"
-  ],
-  "emphasis": [
-   "points",
-   "thank you",
-   "10 gifted"
-  ],
-  "emojis": [
-   {
-    "t": 8305.3,
-    "e": "🔥"
-   },
-   {
-    "t": 8306.0,
-    "e": "👏"
-   }
-  ],
-  "found": "2026-12-17T13:47:32+00:00"
  }
 ]
