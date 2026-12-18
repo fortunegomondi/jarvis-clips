@@ -11,10 +11,11 @@
   "kickvod:01a26388-32c0-718e-86c6-017fd145d29e@2393",
   "twvod:2958185384@597",
   "kickvod:01a26388-32c0-718e-86c6-017fd145d29e@2619",
-  "twvod:2958185384@956"
+  "twvod:2958185384@956",
+  "kickvod:01a26dab-bbc8-7efb-9763-f826a1c50ccb@3236"
  ],
- "turn": 1,
- "made": 11,
+ "turn": 2,
+ "made": 12,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -37,7 +38,7 @@
   "twvod:2961660241",
   "kickvod:01a275df-1560-78c0-addb-9fcec45d03b0"
  ],
- "last_name": "Lacy",
+ "last_name": "N3on",
  "history": [
   {
    "when": "2026-12-11T20:15+00:00",
@@ -115,6 +116,13 @@
    "title": "Lacy’s Hilarious Aasai Confusion 🤣",
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261218-1648-lacy/lacy-12181648.mp4"
+  },
+  {
+   "when": "2026-12-18T23:56+00:00",
+   "name": "N3on",
+   "title": "N3on’s Wild Camel Milk Reveal 😲",
+   "score": 8.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261218-2356-n3on/n3on-12182356.mp4"
   }
  ],
  "mine_turn": 4
