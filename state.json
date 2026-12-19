@@ -12,10 +12,11 @@
   "twvod:2958185384@597",
   "kickvod:01a26388-32c0-718e-86c6-017fd145d29e@2619",
   "twvod:2958185384@956",
-  "kickvod:01a26dab-bbc8-7efb-9763-f826a1c50ccb@3236"
+  "kickvod:01a26dab-bbc8-7efb-9763-f826a1c50ccb@3236",
+  "twvod:2962613277@3856"
  ],
- "turn": 2,
- "made": 12,
+ "turn": 3,
+ "made": 13,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -41,7 +42,7 @@
   "twvod:2962574391",
   "twvod:2962613277"
  ],
- "last_name": "N3on",
+ "last_name": "Marlon",
  "history": [
   {
    "when": "2026-12-11T20:15+00:00",
@@ -126,6 +127,13 @@
    "title": "N3on’s Wild Camel Milk Reveal 😲",
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261218-2356-n3on/n3on-12182356.mp4"
+  },
+  {
+   "when": "2026-12-19T15:56+00:00",
+   "name": "Marlon",
+   "title": "Marlon’s 18‑Miss 3‑Point Challenge 😂",
+   "score": 9.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261219-1556-marlon/marlon-12191556.mp4"
   }
  ],
  "mine_turn": 3
