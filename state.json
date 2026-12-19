@@ -40,7 +40,8 @@
   "kickvod:01a275df-1560-78c0-addb-9fcec45d03b0",
   "twvod:2962301983",
   "twvod:2962574391",
-  "twvod:2962613277"
+  "twvod:2962613277",
+  "kickvod:01a28ead-bb00-77e3-80fe-6eb67b3781b7"
  ],
  "last_name": "Marlon",
  "history": [
@@ -136,5 +137,5 @@
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261219-1556-marlon/marlon-12191556.mp4"
   }
  ],
- "mine_turn": 3
+ "mine_turn": 4
 }

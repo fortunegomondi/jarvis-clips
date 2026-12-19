@@ -1024,6 +1024,87 @@
   "found": "2026-12-19T12:49:07+00:00"
  },
  {
+  "id": "kickvod:01a28ead-bb00-77e3-80fe-6eb67b3781b7@5451",
+  "vod": "kickvod:01a28ead-bb00-77e3-80fe-6eb67b3781b7",
+  "url": "https://kick.com/n3on/videos/01a28ead-bb00-77e3-80fe-6eb67b3781b7",
+  "platform": "Kick",
+  "handle": "n3on",
+  "name": "N3on",
+  "start": 5451.0,
+  "end": 5463.0,
+  "score": 8.0,
+  "why": "Funny toilet‑step moment with instant reaction",
+  "hook": "HE STEPPED ON A TOILET",
+  "title": "N3on Steps on a Toilet 😂",
+  "description": "N3on steps out of the car, lands on a toilet and his foot starts stinging!",
+  "hashtags": [
+   "#N3on",
+   "#FunnyFail",
+   "#LiveStream"
+  ],
+  "emphasis": [
+   "s",
+   "t",
+   "e",
+   "p",
+   "p",
+   "e",
+   "d",
+   " "
+  ],
+  "emojis": [
+   {
+    "t": 5453.0,
+    "e": "😂"
+   },
+   {
+    "t": 5456.0,
+    "e": "😱"
+   }
+  ],
+  "found": "2026-12-19T21:41:00+00:00"
+ },
+ {
+  "id": "kickvod:01a28ead-bb00-77e3-80fe-6eb67b3781b7@7022",
+  "vod": "kickvod:01a28ead-bb00-77e3-80fe-6eb67b3781b7",
+  "url": "https://kick.com/n3on/videos/01a28ead-bb00-77e3-80fe-6eb67b3781b7",
+  "platform": "Kick",
+  "handle": "n3on",
+  "name": "N3on",
+  "start": 7022.2,
+  "end": 7034.2,
+  "score": 8.0,
+  "why": "The hype about getting tickets and the surprise ‘sold out’ reveal creates a clear setup and payoff in under 5 seconds.",
+  "hook": "GETTING TICKETS? WATCH THIS!",
+  "title": "N3on Tries to Snag Concert Tickets 😱",
+  "description": "N3on promises tickets, then finds out they're sold out in a hilarious twist.",
+  "hashtags": [
+   "#N3on",
+   "#LiveStream",
+   "#ConcertFail"
+  ],
+  "emphasis": [
+   "tickets",
+   "sold out",
+   "shave that"
+  ],
+  "emojis": [
+   {
+    "t": 7025.7,
+    "e": "🤯"
+   },
+   {
+    "t": 7033.0,
+    "e": "😭"
+   },
+   {
+    "t": 7035.3,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-19T21:41:19+00:00"
+ },
+ {
   "id": "twvod:2955651728@1523",
   "vod": "twvod:2955651728",
   "url": "https://www.twitch.tv/videos/2955651728",
@@ -2218,81 +2299,5 @@
    }
   ],
   "found": "2026-12-16T08:56:08+00:00"
- },
- {
-  "id": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81@1493",
-  "vod": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
-  "url": "https://kick.com/n3on/videos/01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
-  "platform": "Kick",
-  "handle": "n3on",
-  "name": "N3on",
-  "start": 1493.0,
-  "end": 1505.0,
-  "score": 7.0,
-  "why": "The sudden scream and “DONNASS!” creates a shocking, funny reaction that works alone.",
-  "hook": "WHAT DID HE JUST SCREAM?",
-  "title": "N3on’s Epic “DONNASS!” Scream 😱",
-  "description": "N3on loses it with a wild scream and the unexpected word “DONNASS!”",
-  "hashtags": [
-   "#N3on",
-   "#KickStream",
-   "#EpicScream",
-   "#Shorts"
-  ],
-  "emphasis": [
-   "ahhh",
-   "donnass"
-  ],
-  "emojis": [
-   {
-    "t": 1494.0,
-    "e": "😱"
-   },
-   {
-    "t": 1495.0,
-    "e": "😂"
-   }
-  ],
-  "found": "2026-12-17T13:45:05+00:00"
- },
- {
-  "id": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81@3907",
-  "vod": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
-  "url": "https://kick.com/n3on/videos/01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
-  "platform": "Kick",
-  "handle": "n3on",
-  "name": "N3on",
-  "start": 3907.0,
-  "end": 3919.0,
-  "score": 7.0,
-  "why": "The hype glass moment is funny and self‑contained.",
-  "hook": "WHAT'S THIS GLASS?",
-  "title": "N3on's Epic Glass Hype 😂",
-  "description": "N3on gets hyped over a mysterious glass and the chat goes wild.",
-  "hashtags": [
-   "#N3on",
-   "#LiveHype",
-   "#FunnyMoment"
-  ],
-  "emphasis": [
-   "glass",
-   "woo",
-   "hype"
-  ],
-  "emojis": [
-   {
-    "t": 3908.0,
-    "e": "🤯"
-   },
-   {
-    "t": 3909.0,
-    "e": "😂"
-   },
-   {
-    "t": 3910.0,
-    "e": "🔥"
-   }
-  ],
-  "found": "2026-12-17T13:45:31+00:00"
  }
 ]
