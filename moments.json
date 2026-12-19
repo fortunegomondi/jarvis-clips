@@ -1,5 +1,46 @@
 [
  {
+  "id": "twvod:2962613277@3856",
+  "vod": "twvod:2962613277",
+  "url": "https://www.twitch.tv/videos/2962613277",
+  "platform": "Twitch",
+  "handle": "marlon",
+  "name": "Marlon",
+  "start": 3856.0,
+  "end": 3868.0,
+  "score": 9.0,
+  "why": "Funny self‑question about missing 18 threes and the wild “keep shooting” reply",
+  "hook": "CAN YOU KEEP SHOOTING?",
+  "title": "Marlon’s 18‑Miss 3‑Point Challenge 😂",
+  "description": "Marlon asks if he should keep shooting after missing 18 threes straight and gets a wild answer.",
+  "hashtags": [
+   "#Marlon",
+   "#GamingFails",
+   "#FunnyMoments"
+  ],
+  "emphasis": [
+   "m",
+   "i",
+   "s",
+   "s",
+   " ",
+   "1",
+   "8",
+   " "
+  ],
+  "emojis": [
+   {
+    "t": 3861.8,
+    "e": "🤯"
+   },
+   {
+    "t": 3862.2,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-19T12:50:34+00:00"
+ },
+ {
   "id": "twvod:2956113693@2640",
   "vod": "twvod:2956113693",
   "url": "https://www.twitch.tv/videos/2956113693",
@@ -855,6 +896,132 @@
    }
   ],
   "found": "2026-12-18T13:25:35+00:00"
+ },
+ {
+  "id": "twvod:2962574391@3384",
+  "vod": "twvod:2962574391",
+  "url": "https://www.twitch.tv/videos/2962574391",
+  "platform": "Twitch",
+  "handle": "lacy",
+  "name": "Lacy",
+  "start": 3384.4,
+  "end": 3396.4,
+  "score": 8.0,
+  "why": "Lacy’s sudden profanity‑filled reaction to the Gatorade joke is instantly funny and understandable without context.",
+  "hook": "WHAT DID HE SAY NEXT?",
+  "title": "Lacy’s Epic Gatorade Outburst 😂",
+  "description": "Lacy loses it when the coach mentions Gatorade.",
+  "hashtags": [
+   "#Lacy",
+   "#FunnyMoment",
+   "#GatoradeOutburst"
+  ],
+  "emphasis": [
+   "w",
+   "h",
+   "a",
+   "t",
+   " ",
+   "t",
+   "h",
+   "e"
+  ],
+  "emojis": [
+   {
+    "t": 3387.2,
+    "e": "🤬"
+   },
+   {
+    "t": 3388.0,
+    "e": "😂"
+   },
+   {
+    "t": 3389.0,
+    "e": "🥤"
+   }
+  ],
+  "found": "2026-12-19T12:48:31+00:00"
+ },
+ {
+  "id": "twvod:2962574391@6905",
+  "vod": "twvod:2962574391",
+  "url": "https://www.twitch.tv/videos/2962574391",
+  "platform": "Twitch",
+  "handle": "lacy",
+  "name": "Lacy",
+  "start": 6905.5,
+  "end": 6917.5,
+  "score": 8.0,
+  "why": "Funny unexpected question about peeing mid‑game and the absurd 'bubble guts' answer.",
+  "hook": "WHAT IF YOU HAVE TO PEE?",
+  "title": "Lacy Asks About Peeing Mid‑Game 😂",
+  "description": "Lacy wonders what to do if you need to pee during a basketball match and gets a wild answer.",
+  "hashtags": [
+   "#Lacy",
+   "#GamingMoments",
+   "#FunnyClip",
+   "#Twitch"
+  ],
+  "emphasis": [
+   "piss mid game",
+   "bubble guts"
+  ],
+  "emojis": [
+   {
+    "t": 6906.8,
+    "e": "🚽"
+   },
+   {
+    "t": 6911.7,
+    "e": "🤢"
+   },
+   {
+    "t": 6913.0,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-19T12:48:46+00:00"
+ },
+ {
+  "id": "twvod:2962574391@9584",
+  "vod": "twvod:2962574391",
+  "url": "https://www.twitch.tv/videos/2962574391",
+  "platform": "Twitch",
+  "handle": "lacy",
+  "name": "Lacy",
+  "start": 9584.0,
+  "end": 9596.0,
+  "score": 8.0,
+  "why": "Funny roast about missing a shot with a quirky visual joke.",
+  "hook": "CAN YOU BELIEVE THIS MISSED SHOT?",
+  "title": "Lacy's Epic Miss: Is There Glass on the Rim? 🏀",
+  "description": "Lacy misses a shot and gets roasted about a 'glass rim' appearing.",
+  "hashtags": [
+   "#Lacy",
+   "#GamingFail",
+   "#FunnyMoment"
+  ],
+  "emphasis": [
+   "g",
+   "l",
+   "a",
+   "s",
+   "s",
+   " ",
+   "o",
+   "v"
+  ],
+  "emojis": [
+   {
+    "t": 9587.5,
+    "e": "🤯"
+   },
+   {
+    "t": 9588.0,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-19T12:49:07+00:00"
  },
  {
   "id": "twvod:2955651728@1523",
@@ -2127,169 +2294,5 @@
    }
   ],
   "found": "2026-12-17T13:45:31+00:00"
- },
- {
-  "id": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81@4088",
-  "vod": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
-  "url": "https://kick.com/n3on/videos/01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
-  "platform": "Kick",
-  "handle": "n3on",
-  "name": "N3on",
-  "start": 4088.7,
-  "end": 4100.7,
-  "score": 7.0,
-  "why": "A quick hype burst with a funny “Two rides down” line and immediate reaction.",
-  "hook": "WAIT FOR THE HYPE",
-  "title": "N3on’s Epic “Two Rides Down” Hype 😂",
-  "description": "N3on drops a wild hype line and the chat goes crazy.",
-  "hashtags": [
-   "#N3on",
-   "#HypeClip",
-   "#Shorts"
-  ],
-  "emphasis": [
-   "two rides down",
-   "hype",
-   "god"
-  ],
-  "emojis": [
-   {
-    "t": 4090.2,
-    "e": "🔥"
-   },
-   {
-    "t": 4091.9,
-    "e": "😂"
-   }
-  ],
-  "found": "2026-12-17T13:45:36+00:00"
- },
- {
-  "id": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81@4356",
-  "vod": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
-  "url": "https://kick.com/n3on/videos/01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
-  "platform": "Kick",
-  "handle": "n3on",
-  "name": "N3on",
-  "start": 4356.5,
-  "end": 4368.5,
-  "score": 7.0,
-  "why": "A hype reaction with a clear payoff (\"Damn you strong as hell\") that stands alone",
-  "hook": "HE'S GONNA BE STUNNED",
-  "title": "N3on Gets Shocked by Crazy Strength 💪",
-  "description": "N3on reacts to someone’s insane strength on stream",
-  "hashtags": [
-   "#",
-   "#N",
-   "#3",
-   "#o",
-   "#n"
-  ],
-  "emphasis": [
-   "d",
-   "a",
-   "m",
-   "n",
-   " ",
-   "y",
-   "o",
-   "u"
-  ],
-  "emojis": [
-   {
-    "t": 4357.2,
-    "e": "😂"
-   },
-   {
-    "t": 4360.8,
-    "e": "💪"
-   }
-  ],
-  "found": "2026-12-17T13:45:48+00:00"
- },
- {
-  "id": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81@4644",
-  "vod": "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
-  "url": "https://kick.com/n3on/videos/01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81",
-  "platform": "Kick",
-  "handle": "n3on",
-  "name": "N3on",
-  "start": 4644.0,
-  "end": 4656.0,
-  "score": 7.0,
-  "why": "Excited reaction to unknown chat sender creates hype.",
-  "hook": "WHO SENT THIS??",
-  "title": "N3on's Crazy Chat Mystery 😱",
-  "description": "N3on freaks out when the chat sends a surprise message.",
-  "hashtags": [
-   "#N3on",
-   "#LiveChat",
-   "#Shorts"
-  ],
-  "emphasis": [
-   "w",
-   "h",
-   "o",
-   " ",
-   "s",
-   "e",
-   "n",
-   "t"
-  ],
-  "emojis": [
-   {
-    "t": 4647.0,
-    "e": "😲"
-   },
-   {
-    "t": 4651.5,
-    "e": "🤯"
-   },
-   {
-    "t": 4655.0,
-    "e": "😂"
-   }
-  ],
-  "found": "2026-12-17T13:45:58+00:00"
- },
- {
-  "id": "twvod:2960663854@3958",
-  "vod": "twvod:2960663854",
-  "url": "https://www.twitch.tv/videos/2960663854",
-  "platform": "Twitch",
-  "handle": "lacy",
-  "name": "Lacy",
-  "start": 3958.0,
-  "end": 3971.0,
-  "score": 7.0,
-  "why": "Lacy delivers a funny rant about voting the UK out because of its food, clear setup and punchline.",
-  "hook": "WHY IS THE UK VOTED OUT?",
-  "title": "Lacy Roasts the UK Over Food 😂",
-  "description": "Lacy explains why the UK should be voted out because of its terrible food.",
-  "hashtags": [
-   "#Lacy",
-   "#UKRoast",
-   "#FunnyRant"
-  ],
-  "emphasis": [
-   "uk's gotta go",
-   "worst food",
-   "beans on toast"
-  ],
-  "emojis": [
-   {
-    "t": 3960.2,
-    "e": "🤔"
-   },
-   {
-    "t": 3969.5,
-    "e": "😂"
-   },
-   {
-    "t": 3971.0,
-    "e": "🔥"
-   }
-  ],
-  "found": "2026-12-17T13:47:25+00:00"
  }
 ]
