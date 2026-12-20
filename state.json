@@ -14,10 +14,11 @@
   "twvod:2958185384@956",
   "kickvod:01a26dab-bbc8-7efb-9763-f826a1c50ccb@3236",
   "twvod:2962613277@3856",
-  "twvod:2955384860@2637"
+  "twvod:2955384860@2637",
+  "twvod:2959980078@9310"
  ],
- "turn": 4,
- "made": 14,
+ "turn": 0,
+ "made": 15,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -47,7 +48,7 @@
   "twvod:2963425120",
   "twvod:2963437058"
  ],
- "last_name": "Lacy",
+ "last_name": "Kai Cenat",
  "history": [
   {
    "when": "2026-12-11T20:15+00:00",
@@ -146,6 +147,13 @@
    "title": "Lacy’s Epic Anthony Davis Slip 🤣",
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261219-2210-lacy/lacy-12192210.mp4"
+  },
+  {
+   "when": "2026-12-20T16:11+00:00",
+   "name": "Kai Cenat",
+   "title": "Kai Cenat's Epic Birthday Surprise 😂",
+   "score": 8.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261220-1611-kai-cenat/kai-cenat-12201611.mp4"
   }
  ],
  "mine_turn": 3
