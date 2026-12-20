@@ -42,7 +42,10 @@
   "twvod:2962301983",
   "twvod:2962574391",
   "twvod:2962613277",
-  "kickvod:01a28ead-bb00-77e3-80fe-6eb67b3781b7"
+  "kickvod:01a28ead-bb00-77e3-80fe-6eb67b3781b7",
+  "twvod:2963591977",
+  "twvod:2963425120",
+  "twvod:2963437058"
  ],
  "last_name": "Lacy",
  "history": [
@@ -145,5 +148,5 @@
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261219-2210-lacy/lacy-12192210.mp4"
   }
  ],
- "mine_turn": 4
+ "mine_turn": 3
 }
