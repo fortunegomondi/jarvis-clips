@@ -16,10 +16,11 @@
   "twvod:2962613277@3856",
   "twvod:2955384860@2637",
   "twvod:2959980078@9310",
-  "twvod:2959709796@592"
+  "twvod:2959709796@592",
+  "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81@3230"
  ],
- "turn": 1,
- "made": 16,
+ "turn": 2,
+ "made": 17,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -52,7 +53,7 @@
   "twvod:2964358650",
   "twvod:2964416651"
  ],
- "last_name": "Lacy",
+ "last_name": "N3on",
  "history": [
   {
    "when": "2026-12-11T20:15+00:00",
@@ -165,6 +166,13 @@
    "title": "Lacy's HILARIOUS WEIGHT CONFESSION 😂",
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261220-2326-lacy/lacy-12202326.mp4"
+  },
+  {
+   "when": "2026-12-21T20:17+00:00",
+   "name": "N3on",
+   "title": "N3on’s Epic Bait Win! 🎉",
+   "score": 8.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261221-2017-n3on/n3on-12212017.mp4"
   }
  ],
  "mine_turn": 2
