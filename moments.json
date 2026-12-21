@@ -1260,6 +1260,47 @@
   "found": "2026-12-20T12:56:31+00:00"
  },
  {
+  "id": "twvod:2964358650@6550",
+  "vod": "twvod:2964358650",
+  "url": "https://www.twitch.tv/videos/2964358650",
+  "platform": "Twitch",
+  "handle": "kaicenat",
+  "name": "Kai Cenat",
+  "start": 6550.0,
+  "end": 6562.0,
+  "score": 8.0,
+  "why": "The crazy sniper reaction is funny and self‑contained",
+  "hook": "WAIT FOR THE CRAZY SNIP!",
+  "title": "Kai Cenat's INSANE SNIP REACTION 😂",
+  "description": "Kai reacts wildly to an unexpected sniper kill",
+  "hashtags": [
+   "#KaiCenat",
+   "#LiveReaction",
+   "#GamingClip"
+  ],
+  "emphasis": [
+   "c",
+   "r",
+   "a",
+   "z",
+   "y",
+   " ",
+   "s",
+   "n"
+  ],
+  "emojis": [
+   {
+    "t": 6554.0,
+    "e": "🤯"
+   },
+   {
+    "t": 6555.0,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-21T16:12:39+00:00"
+ },
+ {
   "id": "twvod:2955651728@1523",
   "vod": "twvod:2955651728",
   "url": "https://www.twitch.tv/videos/2955651728",
@@ -2268,39 +2309,5 @@
    }
   ],
   "found": "2026-12-16T08:51:18+00:00"
- },
- {
-  "id": "twvod:2959980078@8324",
-  "vod": "twvod:2959980078",
-  "url": "https://www.twitch.tv/videos/2959980078",
-  "platform": "Twitch",
-  "handle": "kaicenat",
-  "name": "Kai Cenat",
-  "start": 8324.0,
-  "end": 8336.0,
-  "score": 7.0,
-  "why": "The \"You dicked out\" line is a clear, funny payoff that works without context.",
-  "hook": "HE SAID THIS OUT LOUD",
-  "title": "Kai Cent's Epic \"You dicked out\" Moment 😂",
-  "description": "Kai drops a hilarious \"You dicked out\" line that cracks up the chat.",
-  "hashtags": [
-   "#KaiCenat",
-   "#FunnyMoment",
-   "#Shorts"
-  ],
-  "emphasis": [
-   "you dicked out"
-  ],
-  "emojis": [
-   {
-    "t": 8326.0,
-    "e": "😂"
-   },
-   {
-    "t": 8328.0,
-    "e": "🤯"
-   }
-  ],
-  "found": "2026-12-16T08:51:39+00:00"
  }
 ]
