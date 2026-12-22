@@ -1301,6 +1301,42 @@
   "found": "2026-12-21T16:12:39+00:00"
  },
  {
+  "id": "twvod:2965099067@5522",
+  "vod": "twvod:2965099067",
+  "url": "https://www.twitch.tv/videos/2965099067",
+  "platform": "Twitch",
+  "handle": "kaicenat",
+  "name": "Kai Cenat",
+  "start": 5522.0,
+  "end": 5534.0,
+  "score": 8.0,
+  "why": "The repeated \"I'm not food\" line is a funny, self‑contained joke that works without context.",
+  "hook": "HE'S NOT FOOD??",
+  "title": "Kai Cenet’s “I’m Not Food” Moment 🤯",
+  "description": "Kai repeats \"I'm not food\" in a hilarious rant about eating wings.",
+  "hashtags": [
+   "#KaiCenat",
+   "#FunnyClip",
+   "#Shorts"
+  ],
+  "emphasis": [
+   "i'm not food",
+   "food",
+   "wing"
+  ],
+  "emojis": [
+   {
+    "t": 5524.2,
+    "e": "🤔"
+   },
+   {
+    "t": 5525.9,
+    "e": "😂"
+   }
+  ],
+  "found": "2026-12-22T14:39:52+00:00"
+ },
+ {
   "id": "twvod:2955651728@1523",
   "vod": "twvod:2955651728",
   "url": "https://www.twitch.tv/videos/2955651728",
@@ -2273,41 +2309,5 @@
    }
   ],
   "found": "2026-12-16T08:51:13+00:00"
- },
- {
-  "id": "twvod:2959980078@5687",
-  "vod": "twvod:2959980078",
-  "url": "https://www.twitch.tv/videos/2959980078",
-  "platform": "Twitch",
-  "handle": "kaicenat",
-  "name": "Kai Cenat",
-  "start": 5687.7,
-  "end": 5699.7,
-  "score": 7.0,
-  "why": "The clip builds a roast and lands with a shocking self‑insult line, clear payoff within seconds",
-  "hook": "WATCH THIS INSULT",
-  "title": "Kai Cenot’s Epic Roast 😂",
-  "description": "Kai gets roasted and drops a shocking self‑insult in seconds",
-  "hashtags": [
-   "#KaiCenat",
-   "#Roast",
-   "#Shorts"
-  ],
-  "emphasis": [
-   "ugly as hell",
-   "n***a",
-   "that's me"
-  ],
-  "emojis": [
-   {
-    "t": 5690.6,
-    "e": "🤯"
-   },
-   {
-    "t": 5691.9,
-    "e": "😂"
-   }
-  ],
-  "found": "2026-12-16T08:51:18+00:00"
  }
 ]
