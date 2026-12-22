@@ -17,10 +17,11 @@
   "twvod:2955384860@2637",
   "twvod:2959980078@9310",
   "twvod:2959709796@592",
-  "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81@3230"
+  "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81@3230",
+  "twvod:2961660241@9507"
  ],
- "turn": 2,
- "made": 17,
+ "turn": 3,
+ "made": 18,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -56,7 +57,7 @@
   "twvod:2965099067",
   "twvod:2965274548"
  ],
- "last_name": "N3on",
+ "last_name": "Marlon",
  "history": [
   {
    "when": "2026-12-11T20:15+00:00",
@@ -176,6 +177,13 @@
    "title": "N3on’s Epic Bait Win! 🎉",
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261221-2017-n3on/n3on-12212017.mp4"
+  },
+  {
+   "when": "2026-12-22T18:00+00:00",
+   "name": "Marlon",
+   "title": "Marlon’s Epic Ball Fail 😆",
+   "score": 8.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261222-1759-marlon/marlon-12221759.mp4"
   }
  ],
  "mine_turn": 2
