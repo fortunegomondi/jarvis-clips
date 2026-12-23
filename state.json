@@ -18,10 +18,15 @@
   "twvod:2959980078@9310",
   "twvod:2959709796@592",
   "kickvod:01a27aa9-14d8-7f5a-bb45-c1d02b2c7d81@3230",
-  "twvod:2961660241@9507"
+  "twvod:2961660241@9507",
+  "twvod:2962574391@3384",
+  "tw:GlutenFreePoisedLegRitzMitz-zSf2NTuWvQSUvC8P",
+  "tw:OutstandingEmpathicBulgogiUncleNox-3GOwub6swrVmt-Ym",
+  "tw:JazzyShyChowderHoneyBadger-SGfNQsR3nbAlmHa-",
+  "tw:SillyPolishedBurritoBleedPurple-P9gRQ1n-53KbOFqt"
  ],
- "turn": 3,
- "made": 18,
+ "turn": 4,
+ "made": 19,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -57,7 +62,7 @@
   "twvod:2965099067",
   "twvod:2965274548"
  ],
- "last_name": "Marlon",
+ "last_name": "Lacy",
  "history": [
   {
    "when": "2026-12-11T20:15+00:00",
@@ -184,6 +189,13 @@
    "title": "Marlon’s Epic Ball Fail 😆",
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261222-1759-marlon/marlon-12221759.mp4"
+  },
+  {
+   "when": "2026-12-23T01:09+00:00",
+   "name": "Lacy",
+   "title": "Lacy Tries to Crawl Into the Shower 😂",
+   "score": 8.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261223-0109-lacy/lacy-12230109.mp4"
   }
  ],
  "mine_turn": 2
