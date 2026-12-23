@@ -23,10 +23,11 @@
   "tw:GlutenFreePoisedLegRitzMitz-zSf2NTuWvQSUvC8P",
   "tw:OutstandingEmpathicBulgogiUncleNox-3GOwub6swrVmt-Ym",
   "tw:JazzyShyChowderHoneyBadger-SGfNQsR3nbAlmHa-",
-  "tw:SillyPolishedBurritoBleedPurple-P9gRQ1n-53KbOFqt"
+  "tw:SillyPolishedBurritoBleedPurple-P9gRQ1n-53KbOFqt",
+  "kickvod:01a28ead-bb00-77e3-80fe-6eb67b3781b7@5451"
  ],
- "turn": 4,
- "made": 19,
+ "turn": 0,
+ "made": 20,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -65,7 +66,7 @@
   "twvod:2966107028",
   "twvod:2966152181"
  ],
- "last_name": "Lacy",
+ "last_name": "N3on",
  "history": [
   {
    "when": "2026-12-11T20:15+00:00",
@@ -199,6 +200,13 @@
    "title": "Lacy Tries to Crawl Into the Shower 😂",
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261223-0109-lacy/lacy-12230109.mp4"
+  },
+  {
+   "when": "2026-12-23T18:15+00:00",
+   "name": "N3on",
+   "title": "N3on Steps on a Toilet 😂",
+   "score": 8.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261223-1815-n3on/n3on-12231815.mp4"
   }
  ],
  "mine_turn": 2
