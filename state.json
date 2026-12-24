@@ -28,10 +28,11 @@
   "twvod:2962574391@6905",
   "tw:DeadYummyKleeEleGiggle-Gzx9Y0AJfpdWq4Ic",
   "tw:PowerfulEndearingGuanacoLitty-fumB1J3uzWgpoCBM",
-  "tw:ArtisticPatientSnailPartyTime-7-Rz0UPukny6mzqF"
+  "tw:ArtisticPatientSnailPartyTime-7-Rz0UPukny6mzqF",
+  "kickvod:01a28ead-bb00-77e3-80fe-6eb67b3781b7@7022"
  ],
- "turn": 1,
- "made": 21,
+ "turn": 2,
+ "made": 22,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -72,7 +73,7 @@
   "kickvod:01a2a48c-da00-71fb-bf14-e51aee20b1aa",
   "twvod:2967135881"
  ],
- "last_name": "Lacy",
+ "last_name": "N3on",
  "history": [
   {
    "when": "2026-12-11T20:15+00:00",
@@ -220,6 +221,13 @@
    "title": "Lacy Offers a PS5 and Gets Shocked 😂",
    "score": 7.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261224-0109-lacy/lacy-12240109.mp4"
+  },
+  {
+   "when": "2026-12-24T17:46+00:00",
+   "name": "N3on",
+   "title": "N3on Tries to Snag Concert Tickets 😱",
+   "score": 8.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261224-1746-n3on/n3on-12241746.mp4"
   }
  ],
  "mine_turn": 1
