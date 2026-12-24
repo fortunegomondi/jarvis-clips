@@ -24,10 +24,14 @@
   "tw:OutstandingEmpathicBulgogiUncleNox-3GOwub6swrVmt-Ym",
   "tw:JazzyShyChowderHoneyBadger-SGfNQsR3nbAlmHa-",
   "tw:SillyPolishedBurritoBleedPurple-P9gRQ1n-53KbOFqt",
-  "kickvod:01a28ead-bb00-77e3-80fe-6eb67b3781b7@5451"
+  "kickvod:01a28ead-bb00-77e3-80fe-6eb67b3781b7@5451",
+  "twvod:2962574391@6905",
+  "tw:DeadYummyKleeEleGiggle-Gzx9Y0AJfpdWq4Ic",
+  "tw:PowerfulEndearingGuanacoLitty-fumB1J3uzWgpoCBM",
+  "tw:ArtisticPatientSnailPartyTime-7-Rz0UPukny6mzqF"
  ],
- "turn": 0,
- "made": 20,
+ "turn": 1,
+ "made": 21,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -66,7 +70,7 @@
   "twvod:2966107028",
   "twvod:2966152181"
  ],
- "last_name": "N3on",
+ "last_name": "Lacy",
  "history": [
   {
    "when": "2026-12-11T20:15+00:00",
@@ -207,6 +211,13 @@
    "title": "N3on Steps on a Toilet 😂",
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261223-1815-n3on/n3on-12231815.mp4"
+  },
+  {
+   "when": "2026-12-24T01:10+00:00",
+   "name": "Lacy",
+   "title": "Lacy Offers a PS5 and Gets Shocked 😂",
+   "score": 7.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261224-0109-lacy/lacy-12240109.mp4"
   }
  ],
  "mine_turn": 2
