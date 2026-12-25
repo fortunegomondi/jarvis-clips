@@ -30,10 +30,11 @@
   "tw:PowerfulEndearingGuanacoLitty-fumB1J3uzWgpoCBM",
   "tw:ArtisticPatientSnailPartyTime-7-Rz0UPukny6mzqF",
   "kickvod:01a28ead-bb00-77e3-80fe-6eb67b3781b7@7022",
-  "twvod:2964358650@6550"
+  "twvod:2964358650@6550",
+  "twvod:2965099067@5522"
  ],
- "turn": 3,
- "made": 23,
+ "turn": 4,
+ "made": 24,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -238,6 +239,13 @@
    "title": "Kai Cenat's INSANE SNIP REACTION 😂",
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261225-1747-kai-cenat/kai-cenat-12251747.mp4"
+  },
+  {
+   "when": "2026-12-25T23:28+00:00",
+   "name": "Kai Cenat",
+   "title": "Kai Cenet’s “I’m Not Food” Moment 🤯",
+   "score": 8.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261225-2328-kai-cenat/kai-cenat-12252328.mp4"
   }
  ],
  "mine_turn": 1
