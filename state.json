@@ -29,10 +29,11 @@
   "tw:DeadYummyKleeEleGiggle-Gzx9Y0AJfpdWq4Ic",
   "tw:PowerfulEndearingGuanacoLitty-fumB1J3uzWgpoCBM",
   "tw:ArtisticPatientSnailPartyTime-7-Rz0UPukny6mzqF",
-  "kickvod:01a28ead-bb00-77e3-80fe-6eb67b3781b7@7022"
+  "kickvod:01a28ead-bb00-77e3-80fe-6eb67b3781b7@7022",
+  "twvod:2964358650@6550"
  ],
- "turn": 2,
- "made": 22,
+ "turn": 3,
+ "made": 23,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -75,7 +76,7 @@
   "kickvod:01a2a352-1fb0-73db-9500-784528ab7a3b",
   "twvod:2967878539"
  ],
- "last_name": "N3on",
+ "last_name": "Kai Cenat",
  "history": [
   {
    "when": "2026-12-11T20:15+00:00",
@@ -230,6 +231,13 @@
    "title": "N3on Tries to Snag Concert Tickets 😱",
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261224-1746-n3on/n3on-12241746.mp4"
+  },
+  {
+   "when": "2026-12-25T17:47+00:00",
+   "name": "Kai Cenat",
+   "title": "Kai Cenat's INSANE SNIP REACTION 😂",
+   "score": 8.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261225-1747-kai-cenat/kai-cenat-12251747.mp4"
   }
  ],
  "mine_turn": 1
