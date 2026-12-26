@@ -32,10 +32,14 @@
   "kickvod:01a28ead-bb00-77e3-80fe-6eb67b3781b7@7022",
   "twvod:2964358650@6550",
   "twvod:2965099067@5522",
-  "twvod:2966107028@16470"
+  "twvod:2966107028@16470",
+  "tw:AgreeableThirstyHamsterRickroll-2FLvV0xh2_7re9pb",
+  "tw:PricklyViscousFiddleheadsNerfRedBlaster-tvDudSvdTcSpwQ9m",
+  "tw:ApatheticShortDaikonPhilosoraptor-AzzQ02Gtzg7Z0O3m",
+  "tw:BombasticWonderfulJalapenoPeoplesChamp-fUQNgO1jj8OD6DAp"
  ],
- "turn": 0,
- "made": 25,
+ "turn": 1,
+ "made": 26,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -78,7 +82,7 @@
   "kickvod:01a2a352-1fb0-73db-9500-784528ab7a3b",
   "twvod:2967878539"
  ],
- "last_name": "Kai Cenat",
+ "last_name": "Lacy",
  "history": [
   {
    "when": "2026-12-11T20:15+00:00",
@@ -254,6 +258,13 @@
    "title": "Kai Cenat’s Epic YOOOO! Moment 😂",
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261226-1653-kai-cenat/kai-cenat-12261653.mp4"
+  },
+  {
+   "when": "2026-12-26T23:03+00:00",
+   "name": "Lacy",
+   "title": "Lacy Finds a PC in a Claw Machine 😳",
+   "score": 8.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261226-2303-lacy/lacy-12262303.mp4"
   }
  ],
  "mine_turn": 1
