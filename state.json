@@ -31,10 +31,11 @@
   "tw:ArtisticPatientSnailPartyTime-7-Rz0UPukny6mzqF",
   "kickvod:01a28ead-bb00-77e3-80fe-6eb67b3781b7@7022",
   "twvod:2964358650@6550",
-  "twvod:2965099067@5522"
+  "twvod:2965099067@5522",
+  "twvod:2966107028@16470"
  ],
- "turn": 4,
- "made": 24,
+ "turn": 0,
+ "made": 25,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -246,6 +247,13 @@
    "title": "Kai Cenet’s “I’m Not Food” Moment 🤯",
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261225-2328-kai-cenat/kai-cenat-12252328.mp4"
+  },
+  {
+   "when": "2026-12-26T16:53+00:00",
+   "name": "Kai Cenat",
+   "title": "Kai Cenat’s Epic YOOOO! Moment 😂",
+   "score": 8.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261226-1653-kai-cenat/kai-cenat-12261653.mp4"
   }
  ],
  "mine_turn": 1
