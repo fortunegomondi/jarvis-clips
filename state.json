@@ -36,10 +36,11 @@
   "tw:AgreeableThirstyHamsterRickroll-2FLvV0xh2_7re9pb",
   "tw:PricklyViscousFiddleheadsNerfRedBlaster-tvDudSvdTcSpwQ9m",
   "tw:ApatheticShortDaikonPhilosoraptor-AzzQ02Gtzg7Z0O3m",
-  "tw:BombasticWonderfulJalapenoPeoplesChamp-fUQNgO1jj8OD6DAp"
+  "tw:BombasticWonderfulJalapenoPeoplesChamp-fUQNgO1jj8OD6DAp",
+  "tw:AmazonianOptimisticSnakeGingerPower-s1nhelwwhD1oN2fV"
  ],
- "turn": 1,
- "made": 26,
+ "turn": 2,
+ "made": 27,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -266,6 +267,13 @@
    "title": "Lacy Finds a PC in a Claw Machine 😳",
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261226-2303-lacy/lacy-12262303.mp4"
+  },
+  {
+   "when": "2026-12-27T17:26+00:00",
+   "name": "Lacy",
+   "title": "Lacy's Epic Blame Game Over a Crack 😱",
+   "score": 7.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261227-1726-lacy/lacy-12271726.mp4"
   }
  ],
  "mine_turn": 2
