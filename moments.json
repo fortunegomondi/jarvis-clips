@@ -1378,6 +1378,47 @@
   "found": "2026-12-23T14:25:26+00:00"
  },
  {
+  "id": "twvod:2970420524@438",
+  "vod": "twvod:2970420524",
+  "url": "https://www.twitch.tv/videos/2970420524",
+  "platform": "Twitch",
+  "handle": "lacy",
+  "name": "Lacy",
+  "start": 438.5,
+  "end": 450.5,
+  "score": 8.0,
+  "why": "Strong hype rant with a funny payoff about unexpected gifts.",
+  "hook": "TWITTER HATE TURNED GIFT",
+  "title": "Lacy's Hype Turned Into Crazy Gift Reveal 😂",
+  "description": "Lacy rages at Twitter hate and then drops a shocking gift surprise.",
+  "hashtags": [
+   "#Lacy",
+   "#LiveReaction",
+   "#HypeMoment"
+  ],
+  "emphasis": [
+   "i",
+   "",
+   "m",
+   " ",
+   "n",
+   "o",
+   "t",
+   " "
+  ],
+  "emojis": [
+   {
+    "t": 439.2,
+    "e": "🔥"
+   },
+   {
+    "t": 445.2,
+    "e": "🎁"
+   }
+  ],
+  "found": "2026-12-27T22:39:52+00:00"
+ },
+ {
   "id": "twvod:2955651728@1523",
   "vod": "twvod:2955651728",
   "url": "https://www.twitch.tv/videos/2955651728",
@@ -2279,41 +2320,5 @@
    }
   ],
   "found": "2026-12-15T14:31:28+00:00"
- },
- {
-  "id": "kickvod:01a278d2-d9f0-721a-ab30-8faf232c5604@14017",
-  "vod": "kickvod:01a278d2-d9f0-721a-ab30-8faf232c5604",
-  "url": "https://kick.com/n3on/videos/01a278d2-d9f0-721a-ab30-8faf232c5604",
-  "platform": "Kick",
-  "handle": "n3on",
-  "name": "N3on",
-  "start": 14017.0,
-  "end": 14031.0,
-  "score": 7.0,
-  "why": "Clear punchline about the singer flipping a car with hype reaction.",
-  "hook": "WHO FLIPPED THE CAR?",
-  "title": "N3on Reacts to the Singer Who Flipped a Car 🚗",
-  "description": "N3on discovers the singer is the guy who flipped a car and goes wild.",
-  "hashtags": [
-   "#N3on",
-   "#KickStream",
-   "#FunnyMoment",
-   "#CarFlip"
-  ],
-  "emphasis": [
-   "the singer",
-   "flipped the car"
-  ],
-  "emojis": [
-   {
-    "t": 14027.0,
-    "e": "🤯"
-   },
-   {
-    "t": 14028.0,
-    "e": "😂"
-   }
-  ],
-  "found": "2026-12-15T14:31:46+00:00"
  }
 ]
