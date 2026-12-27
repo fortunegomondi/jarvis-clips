@@ -37,10 +37,11 @@
   "tw:PricklyViscousFiddleheadsNerfRedBlaster-tvDudSvdTcSpwQ9m",
   "tw:ApatheticShortDaikonPhilosoraptor-AzzQ02Gtzg7Z0O3m",
   "tw:BombasticWonderfulJalapenoPeoplesChamp-fUQNgO1jj8OD6DAp",
-  "tw:AmazonianOptimisticSnakeGingerPower-s1nhelwwhD1oN2fV"
+  "tw:AmazonianOptimisticSnakeGingerPower-s1nhelwwhD1oN2fV",
+  "twvod:2970420524@438"
  ],
- "turn": 2,
- "made": 27,
+ "turn": 3,
+ "made": 28,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -275,6 +276,13 @@
    "title": "Lacy's Epic Blame Game Over a Crack 😱",
    "score": 7.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261227-1726-lacy/lacy-12271726.mp4"
+  },
+  {
+   "when": "2026-12-27T22:53+00:00",
+   "name": "Lacy",
+   "title": "Lacy's Hype Turned Into Crazy Gift Reveal 😂",
+   "score": 8.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261227-2253-lacy/lacy-12272253.mp4"
   }
  ],
  "mine_turn": 2
