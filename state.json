@@ -45,10 +45,12 @@
   "tw:ZanySuaveBoarRlyTho-JOKvi2XT3Fx7IEOq",
   "tw:MotionlessFriendlyKaleTwitchRPG-ezN67IqTMbNNvHQ6",
   "tw:FreezingSmoothElkBlargNaut-1aJTlk0pdEmMCp6w",
-  "tw:ExquisiteSpeedySwanDendiFace-VUzSreCS3-ZBMNE0"
+  "tw:ExquisiteSpeedySwanDendiFace-VUzSreCS3-ZBMNE0",
+  "tw:ExpensiveThoughtfulSalamanderJebaited-cWA3Pm0Zq9cil6vQ",
+  "tw:FrailBenevolentOkapiWOOP-JwAOE7rOAM_0yVP7"
  ],
- "turn": 4,
- "made": 29,
+ "turn": 0,
+ "made": 30,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -298,6 +300,13 @@
    "title": "Kai Cenat's INSANE Chain Reveal 😱",
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261229-1856-kai-cenat/kai-cenat-12291856.mp4"
+  },
+  {
+   "when": "2026-12-30T01:29+00:00",
+   "name": "Kai Cenat",
+   "title": "Kai Cenat Tries on Spider‑Man Suit 😱",
+   "score": 7.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261230-0128-kai-cenat/kai-cenat-12300128.mp4"
   }
  ],
  "mine_turn": 2
