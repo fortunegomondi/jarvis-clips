@@ -47,10 +47,11 @@
   "tw:FreezingSmoothElkBlargNaut-1aJTlk0pdEmMCp6w",
   "tw:ExquisiteSpeedySwanDendiFace-VUzSreCS3-ZBMNE0",
   "tw:ExpensiveThoughtfulSalamanderJebaited-cWA3Pm0Zq9cil6vQ",
-  "tw:FrailBenevolentOkapiWOOP-JwAOE7rOAM_0yVP7"
+  "tw:FrailBenevolentOkapiWOOP-JwAOE7rOAM_0yVP7",
+  "tw:SmoothTangentialArtichokeTheRinger-nDqWdMJOGctVNlzh"
  ],
- "turn": 0,
- "made": 30,
+ "turn": 1,
+ "made": 31,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -99,13 +100,6 @@
  ],
  "last_name": "Kai Cenat",
  "history": [
-  {
-   "when": "2026-12-11T20:15+00:00",
-   "name": "Kai Cenat",
-   "title": "Kai Cenat Names His Favorite Marvel Movies 😂",
-   "score": 8.0,
-   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261211-2015-kai-cenat/kai-cenat-12112015.mp4"
-  },
   {
    "when": "2026-12-12T07:24+00:00",
    "name": "Kai Cenat",
@@ -308,6 +302,13 @@
    "title": "Kai Cenat Tries on Spider‑Man Suit 😱",
    "score": 7.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261230-0128-kai-cenat/kai-cenat-12300128.mp4"
+  },
+  {
+   "when": "2026-12-30T18:31+00:00",
+   "name": "Kai Cenat",
+   "title": "Kai Cenet Triggers Self‑Destruct Cannon 😂",
+   "score": 7.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261230-1831-kai-cenat/kai-cenat-12301831.mp4"
   }
  ],
  "mine_turn": 2
