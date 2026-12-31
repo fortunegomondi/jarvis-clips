@@ -49,10 +49,12 @@
   "tw:ExpensiveThoughtfulSalamanderJebaited-cWA3Pm0Zq9cil6vQ",
   "tw:FrailBenevolentOkapiWOOP-JwAOE7rOAM_0yVP7",
   "tw:SmoothTangentialArtichokeTheRinger-nDqWdMJOGctVNlzh",
-  "tw:SuperDaintyCatTheThing-OsxQc5sR5nmPb_uB"
+  "tw:SuperDaintyCatTheThing-OsxQc5sR5nmPb_uB",
+  "tw:ResoluteSpikyShallotLitFam-ygdB94lJ8xXLNkTe",
+  "tw:PoisedSinglePlumageGOWSkull-RQ4N1KyW5uKdw7gs"
  ],
- "turn": 2,
- "made": 32,
+ "turn": 3,
+ "made": 33,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -100,15 +102,8 @@
   "twvod:2972493901",
   "twvod:2973504527"
  ],
- "last_name": "Lacy",
+ "last_name": "Marlon",
  "history": [
-  {
-   "when": "2026-12-12T11:27+00:00",
-   "name": "N3on",
-   "title": "N3on Tries to Explain Chipmunks Manager 😂",
-   "score": 8.0,
-   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261212-1127-n3on/n3on-12121127.mp4"
-  },
   {
    "when": "2026-12-13T03:00+00:00",
    "name": "Kai Cenat",
@@ -311,6 +306,13 @@
    "title": "Lacy Announces Path to Pro! 🚀",
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261231-0134-lacy/lacy-12310134.mp4"
+  },
+  {
+   "when": "2026-12-31T18:51+00:00",
+   "name": "Marlon",
+   "title": "Marlon Gets His Foot Stuck 😂",
+   "score": 7.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261231-1851-marlon/marlon-12311851.mp4"
   }
  ],
  "mine_turn": 2
