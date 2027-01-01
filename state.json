@@ -51,10 +51,15 @@
   "tw:SmoothTangentialArtichokeTheRinger-nDqWdMJOGctVNlzh",
   "tw:SuperDaintyCatTheThing-OsxQc5sR5nmPb_uB",
   "tw:ResoluteSpikyShallotLitFam-ygdB94lJ8xXLNkTe",
-  "tw:PoisedSinglePlumageGOWSkull-RQ4N1KyW5uKdw7gs"
+  "tw:PoisedSinglePlumageGOWSkull-RQ4N1KyW5uKdw7gs",
+  "tw:SoftDeadCaterpillarCmonBruh-o-tLs-GRtUY0mekM",
+  "tw:JollyAbstemiousBadgerDAESuppy-tz8ZI_bBsD8q2aLM",
+  "tw:BeautifulAssiduousDinosaurGingerPower-38Y1GulJVyKwFMS4",
+  "tw:HelplessCrepuscularAlligatorDancingBanana-Caxv9TBiHYRfVokU",
+  "tw:PricklyBitterDragonflyBibleThump-ckZ2V1Bz-J7zkjN2"
  ],
- "turn": 3,
- "made": 33,
+ "turn": 4,
+ "made": 34,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -104,13 +109,6 @@
  ],
  "last_name": "Marlon",
  "history": [
-  {
-   "when": "2026-12-13T03:00+00:00",
-   "name": "Kai Cenat",
-   "title": "Kai Cenat's Epic \"Lord Doom\" Moment 😂",
-   "score": 7.0,
-   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261213-0300-kai-cenat/kai-cenat-12130300.mp4"
-  },
   {
    "when": "2026-12-14T02:30+00:00",
    "name": "Lacy",
@@ -313,6 +311,13 @@
    "title": "Marlon Gets His Foot Stuck 😂",
    "score": 7.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261231-1851-marlon/marlon-12311851.mp4"
+  },
+  {
+   "when": "2027-01-01T01:33+00:00",
+   "name": "Marlon",
+   "title": "Marlon Reacts to Jason's Unexpected Win 😂",
+   "score": 7.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20270101-0133-marlon/marlon-01010133.mp4"
   }
  ],
  "mine_turn": 2
