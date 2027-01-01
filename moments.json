@@ -1419,6 +1419,47 @@
   "found": "2026-12-27T22:39:52+00:00"
  },
  {
+  "id": "twvod:2974413243@8501",
+  "vod": "twvod:2974413243",
+  "url": "https://www.twitch.tv/videos/2974413243",
+  "platform": "Twitch",
+  "handle": "lacy",
+  "name": "Lacy",
+  "start": 8501.0,
+  "end": 8515.0,
+  "score": 8.0,
+  "why": "Lacy’s hype about breaking TikTok records builds fast and ends with a wild claim, perfect for a punchy Short.",
+  "hook": "WATCH THE RECORD BREAK!",
+  "title": "Lacy Predicts TikTok Record Smash 🚀",
+  "description": "Lacy hypes up a massive TikTok view record and drops a crazy promise.",
+  "hashtags": [
+   "#Lacy",
+   "#TikTokRecord",
+   "#HypeMoment"
+  ],
+  "emphasis": [
+   "break the record",
+   "20 million",
+   "25 million",
+   "buy the new year"
+  ],
+  "emojis": [
+   {
+    "t": 8509.0,
+    "e": "🔥"
+   },
+   {
+    "t": 8512.0,
+    "e": "🤯"
+   },
+   {
+    "t": 8514.0,
+    "e": "💰"
+   }
+  ],
+  "found": "2027-01-01T15:23:19+00:00"
+ },
+ {
   "id": "twvod:2955651728@1523",
   "vod": "twvod:2955651728",
   "url": "https://www.twitch.tv/videos/2955651728",
@@ -2275,50 +2316,5 @@
    }
   ],
   "found": "2026-12-15T14:30:47+00:00"
- },
- {
-  "id": "kickvod:01a278d2-d9f0-721a-ab30-8faf232c5604@13752",
-  "vod": "kickvod:01a278d2-d9f0-721a-ab30-8faf232c5604",
-  "url": "https://kick.com/n3on/videos/01a278d2-d9f0-721a-ab30-8faf232c5604",
-  "platform": "Kick",
-  "handle": "n3on",
-  "name": "N3on",
-  "start": 13752.5,
-  "end": 13764.5,
-  "score": 7.0,
-  "why": "Clear pain hype builds to a funny profanity outburst.",
-  "hook": "WATCH HIS KNEE PAIN REACT",
-  "title": "N3on’s Knee Pain Gets Hilarious 😂",
-  "description": "N3on screams about his knee and drops a wild line.",
-  "hashtags": [
-   "#N3on",
-   "#KneePain",
-   "#LiveStreamMoments"
-  ],
-  "emphasis": [
-   "b",
-   "a",
-   "d",
-   " ",
-   "p",
-   "a",
-   "i",
-   "n"
-  ],
-  "emojis": [
-   {
-    "t": 13753.8,
-    "e": "🤬"
-   },
-   {
-    "t": 13755.9,
-    "e": "😱"
-   },
-   {
-    "t": 13757.0,
-    "e": "😂"
-   }
-  ],
-  "found": "2026-12-15T14:31:28+00:00"
  }
 ]
