@@ -57,10 +57,11 @@
   "tw:BeautifulAssiduousDinosaurGingerPower-38Y1GulJVyKwFMS4",
   "tw:HelplessCrepuscularAlligatorDancingBanana-Caxv9TBiHYRfVokU",
   "tw:PricklyBitterDragonflyBibleThump-ckZ2V1Bz-J7zkjN2",
-  "twvod:2974413243@8501"
+  "twvod:2974413243@8501",
+  "tw:AuspiciousSpikyCiderDendiFace-3iJUHGTFJ1yDm5aR"
  ],
- "turn": 0,
- "made": 35,
+ "turn": 1,
+ "made": 36,
  "mined": [
   "twvod:2955651728",
   "twvod:2956113693",
@@ -109,15 +110,8 @@
   "twvod:2973504527",
   "twvod:2974413243"
  ],
- "last_name": "Lacy",
+ "last_name": "Kai Cenat",
  "history": [
-  {
-   "when": "2026-12-15T08:42+00:00",
-   "name": "N3on",
-   "title": "N3on's Epic Fail! 😱",
-   "score": 8.0,
-   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20261215-0842-n3on/n3on-12150842.mp4"
-  },
   {
    "when": "2026-12-16T05:03+00:00",
    "name": "Kai Cenat",
@@ -320,6 +314,13 @@
    "title": "Lacy Predicts TikTok Record Smash 🚀",
    "score": 8.0,
    "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20270101-1853-lacy/lacy-01011853.mp4"
+  },
+  {
+   "when": "2027-01-02T01:42+00:00",
+   "name": "Kai Cenat",
+   "title": "Kai Cenat Hilariously Claims He's Representing God 😂",
+   "score": 8.0,
+   "video": "https://github.com/fortunegomondi/jarvis-clips/releases/download/short-20270102-0142-kai-cenat/kai-cenat-01020142.mp4"
   }
  ],
  "mine_turn": 2
