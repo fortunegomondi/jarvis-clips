@@ -1460,6 +1460,41 @@
   "found": "2027-01-01T15:23:19+00:00"
  },
  {
+  "id": "twvod:2975243409@22451",
+  "vod": "twvod:2975243409",
+  "url": "https://www.twitch.tv/videos/2975243409",
+  "platform": "Twitch",
+  "handle": "lacy",
+  "name": "Lacy",
+  "start": 22451.4,
+  "end": 22468.5,
+  "score": 8.0,
+  "why": "The future‑date joke about not smoking since 2026 is a clear, self‑contained punchline.",
+  "hook": "She claims she hasn't smoked since…",
+  "title": "Lacy's Crazy 2026 Smoking Claim 😂",
+  "description": "Lacy drops a wild future‑date joke about quitting smoking.",
+  "hashtags": [
+   "#Lacy",
+   "#FunnyClip",
+   "#TikTokShorts",
+   "#GamingMoments"
+  ],
+  "emphasis": [
+   "i haven't smoked since 2026"
+  ],
+  "emojis": [
+   {
+    "t": 22464.2,
+    "e": "🤯"
+   },
+   {
+    "t": 22466.0,
+    "e": "😂"
+   }
+  ],
+  "found": "2027-01-02T14:04:07+00:00"
+ },
+ {
   "id": "twvod:2955651728@1523",
   "vod": "twvod:2955651728",
   "url": "https://www.twitch.tv/videos/2955651728",
@@ -2276,45 +2311,5 @@
    }
   ],
   "found": "2026-12-15T14:30:35+00:00"
- },
- {
-  "id": "kickvod:01a278d2-d9f0-721a-ab30-8faf232c5604@7418",
-  "vod": "kickvod:01a278d2-d9f0-721a-ab30-8faf232c5604",
-  "url": "https://kick.com/n3on/videos/01a278d2-d9f0-721a-ab30-8faf232c5604",
-  "platform": "Kick",
-  "handle": "n3on",
-  "name": "N3on",
-  "start": 7418.0,
-  "end": 7430.0,
-  "score": 7.0,
-  "why": "Clear funny escalation about a cake war with a punchy UFC line.",
-  "hook": "WAR OVER CAKE?",
-  "title": "N3on Starts a Cake War 😂🔥",
-  "description": "N3on and friends argue about a cake war that even gets compared to UFC.",
-  "hashtags": [
-   "#N3on",
-   "#CakeWar",
-   "#FunnyClip"
-  ],
-  "emphasis": [
-   "war",
-   "cake",
-   "ufc"
-  ],
-  "emojis": [
-   {
-    "t": 7423.9,
-    "e": "🤯"
-   },
-   {
-    "t": 7423.9,
-    "e": "🥊"
-   },
-   {
-    "t": 7423.9,
-    "e": "😂"
-   }
-  ],
-  "found": "2026-12-15T14:30:47+00:00"
  }
 ]
